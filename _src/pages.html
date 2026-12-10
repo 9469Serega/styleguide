@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Стайлгайд ХДУ — розширена редакція</title>
+<meta name="claude:search" content="Розширений стайлгайд сайту Херсонського державного університету: інтерактивний довідник редактора на основі офіційного брендбука і стайлгайду kspu.edu. Понад 40 сторінок з правилами для логотипа в різних випадках, кольорів, шрифтів, шапки, меню, футера, посилань і готових компонентів з кодом. Дерево розділів ліворуч, живі приклади, кнопки копіювання коду.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@1,400;1,600&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти до вмісту</a>
+<div class="ut"><div class="ut__in">
+ <div class="ut__soc" aria-hidden="true"><span class="ut__ic">in</span><span class="ut__ic">tg</span><span class="ut__ic">ig</span><span class="ut__ic">f</span><span class="ut__ic">yt</span></div>
+ <span class="ut__sp"></span>
+ <div class="ut__src">Джерела: <a href="https://kspu.edu/styleguide" target="_blank" rel="noopener">Стайлгайд kspu.edu ↗</a><a href="https://kspu.edu/About/Identity" target="_blank" rel="noopener">Брендбук ХДУ ↗</a></div>
+</div></div>
+<header class="hd"><div class="hd__in">
+ <button class="burger" id="burger" aria-controls="side" aria-expanded="false"><svg width="18" height="14" viewBox="0 0 18 14" aria-hidden="true"><path d="M0 1h18M0 7h18M0 13h18" stroke="currentColor" stroke-width="2"/></svg>Розділи</button>
+ <a class="lockup" href="#home"><img src="img/logo-main-color.webp" alt="Емблема ХДУ"><span><b>Стайлгайд ХДУ</b><small>Kherson State University · Sapere aude! · Розширена редакція</small></span></a>
+ <span class="hd__sp"></span>
+ <label class="search"><span class="sr" style="position:absolute;left:-9999px">Пошук по гайду</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Пошук: логотип, футер, посилання…" autocomplete="off"></label>
+</div></header>
+
+<div class="wrap">
+<nav class="side" id="side" aria-label="Розділи гайда"></nav>
+<main id="main" tabindex="-1">
+
+<!-- =================== ПОЧАТОК =================== -->
+<article class="page" id="p-home" data-t="Огляд гайда" data-g="Початок роботи" data-d="З чого складається гайд і як ним користуватися">
+ <section class="hero guide-hero">
+  <div>
+   <p class="guide-hero__eyebrow">Стайлгайд ХДУ · розширена редакція</p>
+   <h1 class="guide-hero__title">Стайлгайд ХДУ: розширена редакція для редакторів сайту</h1>
+   <p class="guide-hero__lead">Тут зібрані правила офіційного <a href="https://kspu.edu/About/Identity" target="_blank" rel="noopener">брендбука ХДУ</a> і <a href="https://kspu.edu/styleguide" target="_blank" rel="noopener">стайлгайду kspu.edu</a>. Ми розгорнули їх у покрокові сторінки з прикладами. Кольори, шрифти, іконки й логотипи взято тільки з офіційних джерел, нового стилю тут немає.</p>
+   <div class="row"><a class="btn-cta" href="#logo-placement">Куди ставити логотип</a><a class="btn-outline-light" href="#how-to-use">Як читати гайд</a></div>
+  </div>
+  <div class="hero__art" aria-hidden="true"><img src="img/logo-main-color.webp" alt="" width="240" height="240"></div>
+ </section>
+ <h2 style="margin-top:0">Розділи</h2>
+ <div class="tiles" id="homeTiles"></div>
+ <h2>Що нового порівняно з чинним стайлгайдом</h2>
+ <ul>
+  <li><b>Логотип у всіх випадках:</b> шапка, футер, банер, соцмережі, фавікон, презентація, документ А4, сайти підрозділів і спільні логотипи з партнерами.</li>
+  <li><b>Наскрізні елементи сайту:</b> окремі правила для службової панелі, головного меню, мобільного меню, бічної колонки, хлібних крихт, футера та глобального оголошення.</li>
+  <li><b>Посилання:</b> як називати посилання, коли відкривати в новій вкладці, як посилатися на файли, пошту й телефон.</li>
+  <li><b>Нові компоненти:</b> картки статистики, події, банер, вкладки, плашки-повідомлення, форма, виноска. Кожен компонент має живий приклад і код.</li>
+  <li><b>Інтерактивні перевірки:</b> контраст кольорових пар, тест фону для логотипа, мінімальний розмір, перевірка тексту посилання, чекліст перед публікацією.</li>
+ </ul>
+</article>
+
+<article class="page" id="p-how-to-use" data-t="Як читати цей гайд" data-g="Початок роботи" data-d="Позначки джерел, ролі, що обов'язково">
+ <p class="lead">Кожне правило в гайді має позначку джерела. Так видно, що взято з офіційних документів, а що ми додали для розширення.</p>
+ <table class="stack"><thead><tr><th>Позначка</th><th>Що означає</th><th>Статус</th></tr></thead><tbody>
+  <tr><td><span class="src src--bb">Брендбук</span></td><td>Правило з розділу <a href="https://kspu.edu/About/Identity" target="_blank" rel="noopener">«Фірмовий стиль університету»</a> (логотипи, кольори CMYK, шрифти, відстані в мм).</td><td>Обов'язкове</td></tr>
+  <tr><td><span class="src src--sg">Стайлгайд</span></td><td>Правило або компонент з <a href="https://kspu.edu/styleguide" target="_blank" rel="noopener">kspu.edu/styleguide</a> (токени сайту, класи, модулі).</td><td>Обов'язкове</td></tr>
+  <tr><td><span class="src src--new">Розширення</span></td><td>Нове правило, яке деталізує брендбук для вебу. Побудоване на офіційних кольорах і компонентах.</td><td>Рекомендоване, до затвердження</td></tr>
+ </tbody></table>
+ <h2>Хто що робить</h2>
+ <div class="dd">
+  <div class="do" style="border-top-color:var(--primary)"><h4 style="margin-top:0">Редактор розділу</h4><ul><li>Публікує новини, сторінки, документи.</li><li>Користується готовими компонентами з розділу «Компоненти».</li><li>Перед публікацією проходить <a href="#checklist">чекліст</a>.</li></ul></div>
+  <div class="do" style="border-top-color:var(--cta)"><h4 style="margin-top:0">Адміністратор сайту</h4><ul><li>Змінює меню, футер, стрічку сервісів, глобальне оголошення.</li><li>Додає іконки у спрайт і логотипи підрозділів.</li><li>Стежить, щоб нові кольори й шрифти не з'являлись.</li></ul></div>
+ </div>
+ <h2>Головні принципи</h2>
+ <ol class="rules">
+  <li><b>Не вигадувати новий стиль.</b> Основний колір ХДУ синій (академічна синь). Інших акцентних кольорів, крім бурштинової кнопки дії, немає.</li>
+  <li><b>Логотип не змінювати.</b> Його не розтягують, не перефарбовують і не обрізають. Версія логотипа залежить від фону (див. <a href="#logo-versions">Версії і фон</a>).</li>
+  <li><b>Оформлення задає сайт, а не редактор.</b> Шрифт, кегль і колір у тексті вручну не ставимо, сайт зрізає їх автоматично.</li>
+  <li><b>Одна сторінка відповідає на одне питання.</b> Заголовки ієрархічні, посилання називаються зрозуміло.</li>
+ </ol>
+</article>
+
+<article class="page" id="p-editing" data-t="Режим редагування і модулі" data-g="Початок роботи" data-d="Як увійти, додати модуль і що де публікувати">
+ <span class="src src--sg">Стайлгайд</span>
+ <p class="lead">Сторінки сайту складаються з модулів. Щоб змінити сторінку, увійдіть, увімкніть редагування і працюйте з модулями.</p>
+ <h2>Як додати модуль</h2>
+ <ol class="steps">
+  <li>Натисніть <span class="kbd">Увійти</span> у службовій панелі і пройдіть авторизацію.</li>
+  <li>Відкрийте потрібну сторінку і натисніть <span class="kbd">✏ Редагування</span>.</li>
+  <li>Відкрийте <span class="kbd">Макет і модулі</span> → <span class="kbd">Додати модуль</span>.</li>
+  <li>Оберіть тип модуля (таблиця нижче), задайте колонку і порядок.</li>
+  <li>Відкрийте <span class="kbd">Вміст</span> модуля, заповніть обидві мови і збережіть.</li>
+ </ol>
+ <h2>Що яким модулем публікувати</h2>
+ <div class="scroll"><table class="stack"><thead><tr><th>Що треба</th><th>Модуль</th><th>Де в гайді</th></tr></thead><tbody>
+  <tr><td>Новина (стрічка + сторінка)</td><td>Publisher/Aggregator</td><td><a href="#cards">Картки</a></td></tr>
+  <tr><td>Текстова сторінка</td><td>HtmlText (TinyMCE, 2 мови)</td><td><a href="#writing">Тексти для вебу</a></td></tr>
+  <tr><td>Фотогалерея</td><td>Gallery</td><td><a href="#gallery">Галерея і слайдер</a></td></tr>
+  <tr><td>Добірка посилань</td><td>Link</td><td><a href="#links">Посилання</a></td></tr>
+  <tr><td>Список документів</td><td>FilesList + файловий менеджер</td><td><a href="#docs">Документи і файли</a></td></tr>
+  <tr><td>Банер, кнопка бічної колонки</td><td>JavaScript (HTML-фрагмент)</td><td><a href="#banners">Банери</a>, <a href="#buttons">Кнопки</a></td></tr>
+  <tr><td>Меню розділу</td><td>Navigation (будується з дерева сторінок)</td><td><a href="#sidebar">Бічна колонка</a></td></tr>
+  <tr><td>Форма зворотного зв'язку</td><td>Wish</td><td><a href="#forms">Форми</a></td></tr>
+  <tr><td>Контакти</td><td>Contacts</td><td><a href="#quotes">Контакт-блок</a></td></tr>
+ </tbody></table></div>
+ <h2>Посилання на сторінки і файли: токени</h2>
+ <p>Усередині вмісту сайт зберігає посилання токенами. Вони не ламаються, коли сторінку перейменовують або переносять.</p>
+ <div class="codewrap"><pre><code>[%PageID:775%]      → адреса сторінки з номером 775
+[%FileID:{guid}%]   → адреса файлу (ID: кнопка 🆔 у файл-менеджері)</code></pre></div>
+ <p>Звичайну адресу (<code>/About/History</code>) теж можна вставляти: під час збереження сайт сам перетворить її на токен.</p>
+</article>
+
+<!-- =================== БРЕНД =================== -->
+<article class="page" id="p-name" data-t="Назва, скорочення і слоган" data-g="Бренд" data-d="Як писати назву університету українською та англійською">
+ <span class="src src--bb">Брендбук</span>
+ <p class="lead">Херсонський державний університет є багатопрофільним закладом вищої освіти зі столітньою історією. Назва і скорочення є зареєстрованим знаком, тому пишемо їх тільки так.</p>
+ <div class="scroll"><table class="stack"><thead><tr><th>Контекст</th><th>Українська</th><th>English</th></tr></thead><tbody>
+  <tr><td>Повна назва</td><td>Херсонський державний університет</td><td>Kherson State University</td></tr>
+  <tr><td>Скорочення</td><td>ХДУ</td><td>KSU</td></tr>
+  <tr><td>Слоган</td><td>Ризикни дізнатись</td><td>SAPERE AUDE! (рекомендовано латиною)</td></tr>
+  <tr><td>Рядок під назвою в шапці сайту</td><td colspan="2">KHERSON STATE UNIVERSITY · SAPERE AUDE! · ЗАСНОВАНО 1917</td></tr>
+ </tbody></table></div>
+ <div class="dd">
+  <div class="do"><h4>Так</h4><ul><li>Перша згадка в тексті повною назвою, далі «ХДУ» або «університет».</li><li>В англійських матеріалах тільки «Kherson State University (KSU)».</li><li>Слоган «Sapere aude!» є на більшості POS-матеріалів.</li></ul></div>
+  <div class="dont"><h4>Не так</h4><ul><li>«ХДУ» в англійському тексті.</li><li>«Херсонський держуніверситет», «ХерсДУ», «KhSU».</li><li>Слоган, перекладений довільно або в лапках-ялинках.</li></ul></div>
+ </div>
+ <h2>Слоган Sapere aude!</h2>
+ <blockquote>Sapere aude! «Зважся на свою думку», «Ризикни дізнатись». Вислів із «Послань» Горація (Epistulae I 2 40).</blockquote>
+ <p><span class="src src--new">Розширення</span> На сайті слоган пишемо в рядку під назвою в шапці і в цитатах. У заголовок сторінки чи в кнопку слоган не ставимо.</p>
+</article>
+
+<article class="page" id="p-logo" data-t="Головний логотип" data-g="Бренд" data-d="Будова емблеми і коли її використовувати">
+ <span class="src src--bb">Брендбук</span>
+ <p class="lead">Головний логотип ХДУ є круглою емблемою. У центрі головний корпус і слоган SAPERE AUDE!, по колу назва українською та англійською, внизу рік заснування 1917.</p>
+ <div class="dd" style="align-items:center">
+  <div style="display:grid;place-items:center;background:var(--surface-low);border-radius:12px;padding:24px"><img src="img/logo-main-color.webp" alt="Головний логотип ХДУ, кольоровий" width="220" height="220"></div>
+  <div>
+   <h3 style="margin-top:0">Складові емблеми</h3>
+   <ol>
+    <li>Зовнішнє кільце з назвою «Херсонський державний університет».</li>
+    <li>Нижня частина кільця з назвою «Kherson State University».</li>
+    <li>Стрічка зі слоганом SAPERE AUDE!</li>
+    <li>Головний корпус університету.</li>
+    <li>Хвилі як символ півдня і річки.</li>
+    <li>Плашка з роком заснування 1917.</li>
+   </ol>
+   <p>Кільце емблеми є стилеутворювальним елементом: у тому ж стилі зроблено кільця логотипів факультетів.</p>
+  </div>
+ </div>
+ <h2>Коли використовувати головний логотип</h2>
+ <table class="stack"><thead><tr><th>Випадок</th><th>Головний логотип</th><th>Малий логотип</th></tr></thead><tbody>
+  <tr><td>Шапка і футер сайту</td><td>✓ (60 px на сайті)</td><td></td></tr>
+  <tr><td>Документи, бланки, дипломи</td><td>✓</td><td></td></tr>
+  <tr><td>Банер, афіша, презентація</td><td>✓</td><td>якщо місця менше за мінімум</td></tr>
+  <tr><td>Фавікон, іконка застосунку</td><td></td><td>✓ <span class="src src--new">Розширення</span></td></tr>
+  <tr><td>Сувеніри малого розміру, значки</td><td></td><td>✓ (від 25 мм)</td></tr>
+  <tr><td>Частина логотипа факультету</td><td></td><td>✓</td></tr>
+ </tbody></table>
+ <div class="note"><p>Файли логотипів у всіх версіях завантажуйте тільки з <a href="https://drive.google.com/drive/folders/1KqTrsP3-n5yZNU5Isk44TfqEqcyfcQRV?usp=sharing" target="_blank" rel="noopener">офіційної папки брендбука</a>. Не беріть логотип з пошуку картинок чи знімка екрана.</p></div>
+</article>
+
+<article class="page" id="p-logo-small" data-t="Малий логотип" data-g="Бренд" data-d="Абревіатура ХДУ в колі для малих розмірів">
+ <span class="src src--bb">Брендбук</span>
+ <p class="lead">Малий логотип є абревіатурою «ХДУ» в колі. Його використовують там, де потрібне маленьке зображення, починаючи від 25 мм, і воно все одно має ясно показувати, що це Херсонський університет.</p>
+ <div class="demo"><div class="demo__bar"><b>Розміри з брендбука</b><span class="sp"></span>масштаб умовний, 1 мм ≈ 3 px</div>
+ <div class="demo__view demo__view--plain"><div class="row" style="align-items:flex-end;gap:28px" id="smallSizes"></div></div></div>
+ <h2>Версії малого логотипа</h2>
+ <div class="sw">
+  <div class="lk"><div class="art" style="justify-content:center;background:#fff"><img src="img/logo-small-color.webp" alt="" style="width:64px"></div><h4>Чорно-сірий, непрозорий</h4><p>З фоном будь-якого кольору, на будь-якому фоні.</p></div>
+  <div class="lk"><div class="art" style="justify-content:center;background:#CBCBCD"><img src="img/logo-small-color.webp" alt="" style="width:64px;filter:grayscale(1)"></div><h4>Чорно-сірий з сірим фоном</h4><p>Для чорно-білого друку.</p></div>
+  <div class="lk"><div class="art" style="justify-content:center;background:var(--brand-ice)"><img src="img/logo-small-line.webp" alt="" class="black-line" style="width:64px"></div><h4>Чорний, прозорий</h4><p>Для друку на папері будь-якого світлішого кольору.</p></div>
+  <div class="lk"><div class="art" style="justify-content:center;background:var(--brand-academic)"><img src="img/logo-small-line.webp" alt="" class="white-line" style="width:64px"></div><h4>Білий, прозорий</h4><p>Для друку на папері будь-якого темнішого кольору.</p></div>
+ </div>
+ <h2>Де малий логотип на сайті</h2>
+ <p><span class="src src--new">Розширення</span></p>
+ <ul>
+  <li>Фавікон і іконка на головному екрані телефона (16, 32, 180, 512 px).</li>
+  <li>Водяний знак у кутку фото для соцмереж, не більше 8% ширини кадру.</li>
+  <li>Заглушка замість фото в картці новини, якщо фото немає.</li>
+  <li>У шапці сайту малий логотип <b>не</b> ставимо, там завжди головна емблема.</li>
+ </ul>
+</article>
+
+<article class="page" id="p-logo-versions" data-t="Версії логотипа і фон" data-g="Бренд" data-d="Яку версію ставити на світлий, темний і кольоровий фон">
+ <span class="src src--bb">Брендбук</span>
+ <p class="lead">Брендбук дає п'ять варіантів головного логотипа. Версію обирають за фоном: логотип має бути виразно видно.</p>
+ <table class="stack"><thead><tr><th>Версія</th><th>Фон</th></tr></thead><tbody>
+  <tr><td>Кольоровий, на непрозорому фоні</td><td>Основна версія, будь-який спокійний фон</td></tr>
+  <tr><td>Чорний, прозорий, у лініях</td><td>Будь-який світліший фон</td></tr>
+  <tr><td>Білий, прозорий, у лініях</td><td>Будь-який темніший фон</td></tr>
+  <tr><td>Будь-якого кольору, у лініях</td><td>Фон, на якому логотип виразно видно</td></tr>
+  <tr><td>Будь-якого кольору, у лініях, з підкладкою</td><td>Біла, чорна або кольорова підкладка під полем логотипа</td></tr>
+ </tbody></table>
+ <h2>Перевірка: який логотип на цей фон</h2>
+ <p>Оберіть фон. Нижче з'явиться версія, яку треба поставити, і пояснення.</p>
+ <div class="demo" id="bgTest">
+  <div class="demo__bar"><b>Фон:</b><div class="seg" id="bgBtns"></div></div>
+  <div class="logo-stage" id="bgStage"><div id="bgLogo"></div></div>
+  <div style="padding:0 16px 16px"><div class="verdict" id="bgVerdict"></div></div>
+ </div>
+ <p><span class="src src--new">Розширення</span> На сайті прозорі версії у лініях отримують із файлу брендбука. Робити «білий логотип» фільтром у CSS можна тільки з прозорої лінійної версії, з кольорової не можна.</p>
+</article>
+
+<article class="page" id="p-logo-clearspace" data-t="Охоронне поле і мінімальний розмір" data-g="Бренд" data-d="Відступи навколо логотипа в мм і px">
+ <p class="lead">Навколо логотипа лишаємо вільне поле. Там немає тексту, краю аркуша чи інших знаків.</p>
+ <h2>Друк <span class="src src--bb">Брендбук</span></h2>
+ <ul>
+  <li>Від зовнішнього краю, верху і низу аркуша щонайменше <b>20 мм</b>.</li>
+  <li>Від тексту поруч <b>3–8 мм</b> залежно від розміру логотипа.</li>
+  <li>Від тексту під логотипом щонайменше <b>8 мм</b>.</li>
+  <li>Над великим заголовком щонайменше <b>15 мм</b>.</li>
+  <li>Якщо логотип вписаний у поле тексту, ширина тексту поруч має вміщати щонайменше 2 слова в рядку.</li>
+ </ul>
+ <h2>Екран <span class="src src--new">Розширення</span></h2>
+ <p>На екрані охоронне поле дорівнює <b>¼ діаметра емблеми</b> з кожного боку. Мінімальний розмір головної емблеми <b>48 px</b>. Менше за це кільце з назвою не читається, тож ставимо малий логотип (від 24 px).</p>
+ <div class="demo">
+  <div class="demo__bar"><b>Спробуйте</b><span class="sp"></span><label style="font-weight:600">Розмір <input type="range" id="csSize" min="16" max="160" value="96"> <output id="csOut">96 px</output></label><button class="btn-mini" id="csToggle" aria-pressed="true">Охоронне поле</button></div>
+  <div class="demo__view demo__view--plain" style="display:grid;place-items:center;min-height:260px"><div class="cs-box" id="csBox"></div></div>
+  <div style="padding:0 16px 16px"><div class="verdict" id="csVerdict"></div></div>
+ </div>
+</article>
+
+<article class="page" id="p-logo-placement" data-t="Розміщення логотипа: усі випадки" data-g="Бренд" data-d="Шапка, футер, банер, соцмережі, фавікон, документ, презентація">
+ <span class="src src--bb">Брендбук</span> <span class="src src--new">Розширення</span>
+ <p class="lead">Оберіть випадок. Покажемо макет, розмір і версію логотипа, а також що там робити не можна.</p>
+ <div class="placements seg" id="plBtns" role="group" aria-label="Випадки розміщення"></div>
+ <div class="demo"><div class="demo__bar"><b id="plTitle"></b><span class="sp"></span><span id="plSize"></span></div>
+  <div class="demo__view" id="plView" style="min-height:220px;display:grid;align-content:center"></div></div>
+ <div class="dd"><div class="do"><h4>Правила</h4><ul id="plDo"></ul></div><div class="dont"><h4>Не можна</h4><ul id="plDont"></ul></div></div>
+</article>
+
+<article class="page" id="p-logo-units" data-t="Логотипи факультетів і підрозділів" data-g="Бренд" data-d="Лок-апи для сайтів і сторінок підрозділів">
+ <span class="src src--bb">Брендбук</span>
+ <p class="lead">Логотипи факультетів побудовані так само, як головний. Усередині символи факультету, навколо кільце з назвою факультету в стилі кільця головного логотипа, унизу посередині кільця малий логотип «ХДУ». Кожен факультет має свій фірмовий колір, його можна використовувати в рекламній продукції факультету.</p>
+ <table class="stack"><thead><tr><th>Факультет</th><th>Файли</th></tr></thead><tbody>
+  <tr><td>Факультет бізнесу і права</td><td><a href="https://drive.google.com/drive/folders/1SF2MI5CdaXMcxqU7x93Mg44Exkznph1E?usp=sharing" target="_blank" rel="noopener">Папка логотипів</a></td></tr>
+  <tr><td>Факультет педагогіки, психології та соціальної роботи</td><td><a href="https://drive.google.com/drive/folders/1M-QJasLOsgHk7ZfgoJZqh4gyPngheAhz" target="_blank" rel="noopener">Папка логотипів</a></td></tr>
+  <tr><td>Факультет цифрових технологій, природничих наук та математики</td><td><a href="https://drive.google.com/drive/folders/18hfONUW3v3Rowk_fv_mo5AZh48j7m7I2" target="_blank" rel="noopener">Папка логотипів</a></td></tr>
+  <tr><td>Факультет медицини, здоров'я та спорту</td><td><a href="https://drive.google.com/drive/folders/1QP1bu7fb8UGsjoAYSjb8wxh_CRuE4r1X" target="_blank" rel="noopener">Папка логотипів</a></td></tr>
+  <tr><td>Факультет філології, журналістики та мистецтв</td><td><a href="https://drive.google.com/drive/folders/1bLnOiVv4xOwofYZoTUUDz79Lrfvh8n-X" target="_blank" rel="noopener">Папка логотипів</a></td></tr>
+ </tbody></table>
+ <p>Власні логотипи мають і структурні підрозділи: Ботанічний сад, Наукова бібліотека, Приймальна комісія, Студентський парламент, Волонтерський центр та інші. Файли є в <a href="https://drive.google.com/drive/folders/1LtjafrZrhrjb-0iP8wliuKZtLvsXLecO" target="_blank" rel="noopener">папці підрозділів</a>.</p>
+ <h2>Варіанти підпису для сторінок підрозділів <span class="src src--new">Розширення</span></h2>
+ <p>Підпис (лок-ап) поєднує емблему з назвою підрозділу. Обираємо варіант за довжиною назви і місцем.</p>
+ <div class="lockups">
+  <div class="lk"><div class="art"><img src="img/logo-main-color.webp" alt=""><div><div class="t1">Херсонський державний університет</div><div class="t2">Kherson State University · Sapere aude! · засновано 1917</div></div></div><h4>A. Головний</h4><p>Шапка головного сайту. Інших варіантів у шапці kspu.edu немає.</p></div>
+  <div class="lk"><div class="art"><img src="img/logo-main-color.webp" alt=""><div class="bar"></div><div><div class="t2">Херсонський державний університет</div><div class="t3">Факультет цифрових технологій, природничих наук та математики</div></div></div><h4>B. Університет + підрозділ</h4><p>Шапка сторінок факультету чи кафедри, якщо в підрозділу немає власного логотипа.</p></div>
+  <div class="lk"><div class="art"><img src="img/logo-main-color.webp" alt=""><div class="bar"></div><div><div class="t3">Приймальна комісія</div><div class="t2">Херсонський державний університет</div></div></div><h4>C. Підрозділ першим</h4><p>Для служб із короткою назвою (до 30 знаків): приймальна комісія, бібліотека.</p></div>
+  <div class="lk"><div class="art stack"><img src="img/logo-main-color.webp" alt=""><div class="t3">Наукова бібліотека</div><div class="t2">Херсонський державний університет</div></div><h4>D. Вертикальний</h4><p>Квадратні формати: аватар, бейдж, обкладинка, вузький футер.</p></div>
+ </div>
+ <div class="note note--warn"><p>Власний логотип підрозділу ставимо <b>поряд</b> з емблемою ХДУ або в тілі сторінки. Замість емблеми ХДУ в шапці сайту його не ставимо.</p></div>
+</article>
+
+<article class="page" id="p-logo-cobrand" data-t="Спільні логотипи з партнерами" data-g="Бренд" data-d="Ряд логотипів, порядок і вирівнювання">
+ <span class="src src--new">Розширення</span>
+ <p class="lead">Коли в матеріалі кілька організацій (проєкт, грант, конференція), логотипи ставлять в один ряд за спільними правилами.</p>
+ <ol class="rules">
+  <li><b>ХДУ першим</b>, якщо університет організатор. Якщо організатор партнер, ХДУ стоїть одразу після нього.</li>
+  <li><b>Однакова оптична висота.</b> Круглі емблеми на 10–15% вищі за прямокутні написи, щоб виглядати однаково.</li>
+  <li><b>Між логотипами</b> відстань не менша за ¼ висоти емблеми ХДУ. Можна ставити тонкі вертикальні розділювачі кольору <code>var(--outline-variant)</code>.</li>
+  <li><b>Одна версія для всіх:</b> або всі кольорові на білому, або всі білі на темному.</li>
+  <li>На сайті ряд логотипів партнерів робимо компонентом <a href="#gallery">«Слайдер»</a> або <code>media-row</code>, а не однією картинкою.</li>
+ </ol>
+ <div class="demo"><div class="demo__bar"><b>Приклад ряду</b></div>
+ <div class="demo__view demo__view--plain"><div class="row" style="gap:22px;justify-content:center">
+  <img src="img/logo-main-color.webp" alt="ХДУ" style="height:72px">
+  <span style="width:1px;height:56px;background:var(--outline-variant)"></span>
+  <span style="height:56px;display:grid;place-items:center;padding:0 16px;border:1px dashed var(--outline);border-radius:8px;color:var(--outline);font-weight:700">ПАРТНЕР 1</span>
+  <span style="width:1px;height:56px;background:var(--outline-variant)"></span>
+  <span style="height:56px;display:grid;place-items:center;padding:0 16px;border:1px dashed var(--outline);border-radius:8px;color:var(--outline);font-weight:700">ПАРТНЕР 2</span>
+ </div></div></div>
+ <p>Логотипи партнерів у прикладі є заглушками.</p>
+</article>
+
+<article class="page" id="p-logo-misuse" data-t="Неправильне використання логотипа" data-g="Бренд" data-d="Найчастіші помилки з логотипом">
+ <span class="src src--bb">Брендбук</span> <span class="src src--sg">Стайлгайд</span>
+ <p class="lead">Логотип ХДУ не розтягують, не перефарбовують і не обрізають поля. Нижче найчастіші помилки на сайті і в соцмережах.</p>
+ <div class="misuse" id="misuse"></div>
+</article>
+
+<article class="page" id="p-colors" data-t="Кольори" data-g="Бренд" data-d="Фірмова палітра брендбука і токени сайту">
+ <span class="src src--bb">Брендбук</span> <span class="src src--sg">Стайлгайд</span>
+ <p class="lead">Основним фірмовим кольором ХДУ є синій, академічна синь. Брендбук задає палітру в CMYK для друку, сайт використовує свої токени. Нових кольорів не вводимо.</p>
+ <h2>Палітра брендбука (друк)</h2>
+ <p>Натисніть на колір, щоб скопіювати значення. HEX виміряно з офіційного файлу палітри, для друку використовуйте CMYK.</p>
+ <div class="sw" id="swBrand"></div>
+ <h2>Токени сайту kspu.edu (екран)</h2>
+ <p>У розмітці на сайті кольори задаємо тільки токенами <code>var(--…)</code>, ніколи HEX. У зовнішніх матеріалах (банер, афіша, презентація) беремо HEX з таблиці.</p>
+ <div class="sw" id="swWeb"></div>
+ <h2>Як палітри пов'язані <span class="src src--new">Розширення</span></h2>
+ <table class="stack"><thead><tr><th>Роль</th><th>Друк (брендбук)</th><th>Сайт (токен)</th></tr></thead><tbody>
+  <tr><td>Основний синій</td><td>CMYK 100 75 15 30</td><td><code>--primary</code> #1E3A8A</td></tr>
+  <tr><td>Темний синій (футер, службова панель)</td><td>CMYK 100 85 35 30</td><td><code>--on-primary-container</code> #0F2042</td></tr>
+  <tr><td>Темний нейтральний (основний текст, темні плитки)</td><td>немає в палітрі друку</td><td><code>--on-surface</code>, <code>--inverse-surface</code> #1E293B</td></tr>
+  <tr><td>Світлі сині плашки</td><td>CMYK 20 5 0 0</td><td><code>--primary-container</code> #DBEAFE</td></tr>
+  <tr><td>Акцент дії</td><td>немає в палітрі друку</td><td><code>--cta</code> #F59E0B, тільки кнопки дії</td></tr>
+  <tr><td>Нейтральні</td><td>CMYK 50 40 40 0, 20 15 15 0</td><td><code>--outline</code>, <code>--outline-variant</code></td></tr>
+ </tbody></table>
+ <div class="note note--err"><p><b>Бірюзовий, зелений, фіолетовий</b> не є кольорами ХДУ. Бірюзовий асоціюється з іншим університетом, тож у матеріалах ХДУ його не використовуємо.</p></div>
+</article>
+
+<article class="page" id="p-color-use" data-t="Кольорові пари і контраст" data-g="Бренд" data-d="Дозволені поєднання тексту і фону, перевірка WCAG">
+ <span class="src src--sg">Стайлгайд</span> <span class="src src--new">Розширення</span>
+ <p class="lead">Контраст тексту до фону має бути не менше 4.5:1, для великих заголовків 3:1. Перевірте пару з фірмових кольорів.</p>
+ <div class="ctrl"><label>Текст <select id="fgSel"></select></label><label>Фон <select id="bgSel"></select></label></div>
+ <div class="dd" style="align-items:stretch">
+  <div class="pair" id="pairDemo">Подати заяву на вступ<br><span style="font-size:14px;font-weight:400">Основний текст 16 px на цьому фоні.</span></div>
+  <div><div class="ratio" id="ratio"></div><div id="ratioV"></div></div>
+ </div>
+ <h2>Затверджені пари</h2>
+ <table class="stack"><thead><tr><th>Пара</th><th>Де</th></tr></thead><tbody>
+  <tr><td><code>--on-surface</code> на <code>--surface</code></td><td>Весь текст сторінок</td></tr>
+  <tr><td><code>--on-cta</code> на <code>--cta</code></td><td>Головна кнопка дії</td></tr>
+  <tr><td>білий на <code>--primary</code></td><td>Заголовок-банер, кнопка «Нагору», плитка <code>hb-tile--primary</code></td></tr>
+  <tr><td>#CBD5E1 і білий на <code>--on-primary-container</code> #0F2042</td><td>Службова панель, футер</td></tr>
+  <tr><td>#16325D на білому, білий на #16325D</td><td>Кнопка side-button (звичайна і при наведенні)</td></tr>
+  <tr><td><code>--on-primary-container</code> на <code>--primary-container</code></td><td>Інформаційні плашки</td></tr>
+  <tr><td><code>--on-tertiary-container</code> на <code>--tertiary-container</code></td><td>Попередження, наліпки довідника</td></tr>
+  <tr><td>білий на фото з затемненням 40–55%</td><td>Банери</td></tr>
+ </tbody></table>
+ <div class="note note--warn"><p>Білий текст на бурштиновій кнопці не проходить перевірку контрасту. Текст на CTA завжди темний (#1E293B).</p></div>
+</article>
+
+<article class="page" id="p-type" data-t="Шрифти і типографіка" data-g="Бренд" data-d="Фірмові шрифти, шкала заголовків на сайті">
+ <p class="lead">Брендбук визначає шрифти для друку і графіки, стайлгайд визначає шрифт і шкалу на сайті.</p>
+ <h2>Фірмові шрифти <span class="src src--bb">Брендбук</span></h2>
+ <table class="stack"><thead><tr><th>Шрифт</th><th>Де</th></tr></thead><tbody>
+  <tr><td><b>Romul</b> (тільки regular)</td><td>Логотип, дипломи, свідоцтва</td></tr>
+  <tr><td><b>Montserrat</b> (regular, bold, light, italic…)</td><td>Заголовки в тексті і рекламна графіка</td></tr>
+  <tr><td><b>Roboto Slab</b></td><td>Заголовки, підписи до фото, рекламна графіка</td></tr>
+  <tr><td><b>Rodeo</b></td><td>Заголовки, підписи до фото, рекламна графіка</td></tr>
+  <tr><td><b>Segoe UI</b></td><td>Текст і рекламна графіка</td></tr>
+ </tbody></table>
+ <h2>Шрифт сайту <span class="src src--sg">Стайлгайд</span></h2>
+ <p>На сайті шрифт Montserrat (400/500/600/700), курсив Inter Italic. Розміри задає сайт, вручну їх не змінюємо.</p>
+ <div class="typo-row"><small>H1 · 25–30 px · 700</small><div style="font-size:var(--fs-h1);font-weight:700">Вступ до магістратури 2026</div></div>
+ <div class="typo-row"><small>H2 · 21–25 px · 600</small><div style="font-size:var(--fs-h2);font-weight:600">Перелік документів</div></div>
+ <div class="typo-row"><small>H3 · 18–21 px · 500</small><div style="font-size:var(--fs-h3);font-weight:500">Для вступників з інших країн</div></div>
+ <div class="typo-row"><small>Текст · 16 px / 1.5</small><div>Українська: ґєїі. <b>Жирний</b>, <em>курсив</em>, <a href="#links">посилання</a>, <code>код</code>.</div></div>
+ <div class="typo-row"><small>Підпис · 13–14 px</small><div style="font-size:13px;color:var(--on-surface-variant)">наказ № 123-Д від 01.09.2026 · PDF</div></div>
+ <h2>Правила</h2>
+ <div class="dd">
+  <div class="do"><h4>Так</h4><ul><li>H1 тільки назва сторінки, один на сторінку.</li><li>Рівні заголовків без пропусків: H2 → H3.</li><li>Заголовок без крапки в кінці.</li></ul></div>
+  <div class="dont"><h4>Не так</h4><ul><li>Усі великі літери в заголовку.</li><li>Жирний текст замість заголовка.</li><li>Times, Comic Sans, декоративні шрифти, кольоровий текст.</li></ul></div>
+ </div>
+</article>
+
+<article class="page" id="p-graphics" data-t="Фонові елементи, іконки і Кіт Василь" data-g="Бренд" data-d="Патерни, іконки Tabler, персонаж">
+ <h2 style="margin-top:0">Фонові елементи <span class="src src--bb">Брендбук</span></h2>
+ <p>Брендбук дає два повторювані елементи: геометричну тривимірну сітку і символічне зображення хвиль. З них роблять фони різного розміру, кольори можна змінювати в межах палітри.</p>
+ <div class="pattern-grid">
+  <figure><div class="poly"></div><figcaption>Геометрична сітка, схематично. Оригінал у папці брендбука.</figcaption></figure>
+  <figure><div class="waves"></div><figcaption>Хвилі, схематично. Оригінал у папці брендбука.</figcaption></figure>
+ </div>
+ <p><span class="src src--new">Розширення</span> На сайті фонові елементи використовуємо тільки у великих банерах і обкладинках. Під текстом сторінок і в картках їх не ставимо.</p>
+ <h2>Іконки <span class="src src--sg">Стайлгайд</span></h2>
+ <ul>
+  <li>Бібліотека Tabler Icons (MIT), близько 5,9 тис. іконок, розміщена на сервері kspu.edu.</li>
+  <li>Тільки однотонні SVG, квадрат 24–48 px. Колір і розмір успадковуються від тексту.</li>
+  <li>Швидкий набір зі спрайта має 60 іконок. Потрібна інша іконка, просіть адміністратора додати її у спрайт.</li>
+ </ul>
+ <div class="codewrap"><pre><code>&lt;span class="ksu-icon" style="--icon:url('/icons/mail.svg')"&gt;&lt;/span&gt;</code></pre></div>
+ <h2>Кіт Василь <span class="src src--bb">Брендбук</span></h2>
+ <p>Вчений кіт Василь уособлює мудрість і авторитет, освіченість і жагу до знань, бажання допомогти. Персонаж у сірих тонах, зрілого віку.</p>
+ <p><span class="src src--new">Розширення</span> Василя використовуємо в матеріалах для вступників і студентів: довідник студента, порожні стани («нічого не знайдено»), сторінка 404, соцмережі. В офіційних документах, наказах і новинах про керівництво Василя не використовуємо.</p>
+</article>
+
+<!-- =================== СТРУКТУРА САЙТУ =================== -->
+<article class="page" id="p-header" data-t="Шапка сайту" data-g="Структура сайту" data-d="Анатомія шапки і що в ній можна змінювати">
+ <span class="src src--sg">Стайлгайд</span> <span class="src src--new">Розширення</span>
+ <p class="lead">Шапка однакова на всіх сторінках. Над нею темна службова панель, у самій шапці емблема з назвою і головне меню в один рядок. Редактори шапку не змінюють, вона налаштовується в темі сайту.</p>
+ <div class="demo"><div class="demo__bar"><b>Шапка kspu.edu, комп'ютер</b><span class="sp"></span><button class="btn-mini" data-num="hdMock" aria-pressed="true">Номери</button></div>
+ <div class="demo__view demo__view--plain" style="padding:0">
+  <div class="mock show-n zoomfit" id="hdMock" style="position:relative;border:0;border-radius:0">
+   <div class="m-ut" style="position:relative"><span class="callout-n" style="left:17.5%;top:9px">1</span><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.5 8.5H3.8V21h2.7V8.5ZM5.1 7.3a1.6 1.6 0 1 0 0-3.3 1.6 1.6 0 0 0 0 3.3ZM21 13.9c0-3-1.6-4.4-3.8-4.4-1.7 0-2.5 1-3 1.6V8.5h-2.7V21h2.7v-6.2c0-1.6.9-2.5 2.1-2.5 1.2 0 1.9.8 1.9 2.5V21H21v-7.1Z"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m21.9 4.3-3 15.1c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.6L18.5 7c.4-.3-.1-.5-.6-.2L7.6 13.3l-4.4-1.4c-1-.3-1-1 .2-1.4l17.2-6.6c.8-.3 1.5.2 1.3.4Z"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.6c-.3-1-1.1-1.8-2.1-2C18.6 4 12 4 12 4s-6.6 0-8.4.4c-1 .3-1.8 1-2.1 2C1 8.2 1 12 1 12s0 3.9.5 5.6c.3 1 1.1 1.8 2.1 2 1.8.4 8.4.4 8.4.4s6.6 0 8.4-.4c1-.3 1.8-1 2.1-2 .5-1.7.5-5.6.5-5.6ZM9.8 15.5v-7l6 3.5-6 3.5Z"/></svg></span><span class="sp"></span><span class="srch">Пошук…</span><span class="ic ic--plain"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span><span class="ic ic--plain"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><span class="ic ic--plain"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="4.5" r="2.2"/><path d="M12 8c-3 0-5.6-.6-5.6-.6l-.5 1.9s2.6.7 4.6.8v3.4l-2.2 7.2 1.9.7 2-6.5h.6l2 6.5 1.9-.7-2.2-7.2V10c2-.1 4.6-.8 4.6-.8l-.5-1.9S15 8 12 8z"/></svg></span><span class="pill"><b>Укр</b><i>Eng</i></span><span class="ic ic--plain"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></span><span>Увійти</span><span class="cta">Кабінет KSU24</span><span class="callout-n" style="left:52%;top:9px">2</span></div>
+   <div class="m-hd"><span class="callout-n" style="left:4px;top:6px">3</span><img src="img/logo-main-color.webp" alt=""><div><b>Херсонський державний університет</b><small>Kherson State University · Sapere aude! · засновано 1917</small></div><span class="callout-n" style="left:20%;top:68px">4</span><ul class="m-inl" aria-label="Меню (макет)"><li><span>Університет</span></li><li><span>Освіта</span></li><li><span>Наука</span></li><li><span>Викладачу</span></li><li><span>Студенту</span></li><li><span>Прозорість</span></li><li><span>Абітурієнту</span></li><li><span>Контакти</span></li></ul><span class="callout-n" style="right:3%;top:58px">5</span></div>
+  </div>
+ </div></div>
+ <p class="zoomfit-note">Макет у справжніх розмірах kspu.edu (емблема 60 px, назва 1.3rem, меню 0.9rem), зменшений під ширину сторінки.</p>
+  <ul class="legend">
+  <li><b class="n">1</b><span><b>Соцмережі.</b> LinkedIn, Telegram, Instagram, Facebook, YouTube: білі іконки 15 px у напівпрозорих квадратах 28×28 px з радіусом 8 px. Тільки офіційні сторінки університету.</span></li>
+  <li><b class="n">2</b><span><b>Службові дії.</b> Пошук, корпоративна пошта, автопереклад сторінки, налаштування доступності, мова «Укр / Eng», «Увійти» і пігулка «Кабінет KSU24». Див. <a href="#utility">Службова панель</a>.</span></li>
+  <li><b class="n">3</b><span><b>Емблема.</b> Головний кольоровий логотип 60×60 px (на телефоні 48×48 px, до 560 px 44×44 px), посилання на головну. На наведення емблема злегка збільшується.</span></li>
+  <li><b class="n">4</b><span><b>Назва і рядок під нею.</b> «Херсонський державний університет» (колір <code>--primary</code>, вага 700) і «Kherson State University · Sapere aude! · засновано 1917» (великі літери, 0.72rem, <code>--on-surface-variant</code>).</span></li>
+  <li><b class="n">5</b><span><b>Головне меню.</b> Вісім розділів у рядок праворуч від назви, синім <code>--primary</code>, вага 600. Підменю відкривається під пунктом. До 1024 px замість рядка кнопка «Меню». Див. <a href="#menu">Головне меню</a>.</span></li>
+ </ul>
+ <h2>Як шапка зроблена на kspu.edu</h2>
+ <table class="stack"><thead><tr><th>Що</th><th>Значення</th></tr></thead><tbody>
+  <tr><td data-l="Що">Фон</td><td data-l="Значення">білий <code>--surface-container-lowest</code>, тінь <code>--elevation-1</code></td></tr>
+  <tr><td data-l="Що">Нижня лінія</td><td data-l="Значення">одна лінія 3 px: синя <code>--primary</code> на 60 % ширини, далі плавний перехід у бурштиновий <code>--cta</code></td></tr>
+  <tr><td data-l="Що">Висота</td><td data-l="Значення">близько 84 px на комп'ютері (емблема 60 px + відступи 0.65rem + лінія), на телефоні близько 72 px</td></tr>
+  <tr><td data-l="Що">Прокрутка</td><td data-l="Значення">шапка прилипає до верху (<code>position: sticky</code>), службова панель прокручується разом зі сторінкою</td></tr>
+  <tr><td data-l="Що">До 1024 px</td><td data-l="Значення">меню в рядку замінює кнопка «Меню»; шапка перестає прилипати до верху</td></tr>
+   <tr><td data-l="Що">Телефон (до 640 px)</td><td data-l="Значення">рядок під назвою ховається, емблема 48 px</td></tr>
+   <tr><td data-l="Що">Вузький телефон (до 560 px)</td><td data-l="Значення">емблема 44 px, назва 0.92rem, відступи шапки 0.45rem 1rem</td></tr>
+ </tbody></table>
+ <h2>Правила</h2>
+ <ol class="rules">
+  <li>Емблема в шапці завжди ліворуч і завжди веде на головну сторінку.</li>
+  <li>Під шапкою одна лінія 3 px із синього в бурштиновий. Інших смуг, рамок і фонових картинок у шапці немає.</li>
+  <li>На сторінках факультетів і підрозділів шапка та сама. Назва підрозділу йде в <a href="#breadcrumbs">заголовок сторінки</a>, а не в шапку.</li>
+  <li>Назву університету в шапці не скорочують до «ХДУ» і не перекладають: англійська назва вже є в рядку під нею.</li>
+  <li>Нові пункти головного меню додає тільки адміністратор теми. Розділ підрозділу живе всередині наявного розділу меню.</li>
+ </ol>
+</article>
+
+<article class="page" id="p-utility" data-t="Службова панель" data-g="Структура сайту" data-d="Верхня темна смуга: соцмережі, пошук, пошта, мова, вхід">
+ <span class="src src--sg">Стайлгайд</span> <span class="src src--new">Розширення</span>
+ <p class="lead">Службова панель дає швидкий доступ до інструментів, а не до змісту: пошуку, пошти, перекладу, доступності, мови і входу. Зміст сайту в ній не дублюємо.</p>
+ <div class="demo"><div class="demo__bar"><b>Службова панель kspu.edu</b></div><div class="demo__view demo__view--plain" style="padding:0"><div class="mock" style="border:0;border-radius:0"><div class="m-ut" style="position:relative"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.5 8.5H3.8V21h2.7V8.5ZM5.1 7.3a1.6 1.6 0 1 0 0-3.3 1.6 1.6 0 0 0 0 3.3ZM21 13.9c0-3-1.6-4.4-3.8-4.4-1.7 0-2.5 1-3 1.6V8.5h-2.7V21h2.7v-6.2c0-1.6.9-2.5 2.1-2.5 1.2 0 1.9.8 1.9 2.5V21H21v-7.1Z"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m21.9 4.3-3 15.1c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.6L18.5 7c.4-.3-.1-.5-.6-.2L7.6 13.3l-4.4-1.4c-1-.3-1-1 .2-1.4l17.2-6.6c.8-.3 1.5.2 1.3.4Z"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.6c-.3-1-1.1-1.8-2.1-2C18.6 4 12 4 12 4s-6.6 0-8.4.4c-1 .3-1.8 1-2.1 2C1 8.2 1 12 1 12s0 3.9.5 5.6c.3 1 1.1 1.8 2.1 2 1.8.4 8.4.4 8.4.4s6.6 0 8.4-.4c1-.3 1.8-1 2.1-2 .5-1.7.5-5.6.5-5.6ZM9.8 15.5v-7l6 3.5-6 3.5Z"/></svg></span><span class="sp"></span><span class="srch">Пошук…</span><span class="ic ic--plain"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span><span class="ic ic--plain"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><span class="ic ic--plain"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="4.5" r="2.2"/><path d="M12 8c-3 0-5.6-.6-5.6-.6l-.5 1.9s2.6.7 4.6.8v3.4l-2.2 7.2 1.9.7 2-6.5h.6l2 6.5 1.9-.7-2.2-7.2V10c2-.1 4.6-.8 4.6-.8l-.5-1.9S15 8 12 8z"/></svg></span><span class="pill"><b>Укр</b><i>Eng</i></span><span class="ic ic--plain"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></span><span>Увійти</span><span class="cta">Кабінет KSU24</span></div></div></div></div>
+ <h2>Що в панелі зараз</h2>
+ <table class="stack"><thead><tr><th>Елемент</th><th>Як зроблено на kspu.edu</th><th>Правило</th></tr></thead><tbody>
+  <tr><td data-l="Елемент">Фон і текст</td><td data-l="Як зроблено">фон <code>--on-primary-container</code> #0F2042, текст #CBD5E1, 0.8rem; посилання на наведення білі й підкреслені</td><td data-l="Правило">панель завжди темно-синя, не <code>--primary</code></td></tr>
+  <tr><td data-l="Елемент">Соцмережі</td><td data-l="Як зроблено">5 іконок: LinkedIn, Telegram, Instagram, Facebook, YouTube; квадрат 28 px, радіус 8 px, фон білий 12 %</td><td data-l="Правило">тільки офіційні акаунти ХДУ, однотонні білі іконки, не більше 6</td></tr>
+  <tr><td data-l="Елемент">Пошук</td><td data-l="Як зроблено">поле-пігулка 150 px з підказкою «Пошук…» і кнопкою-лупою</td><td data-l="Правило">одне поле, шукає по всьому сайту</td></tr>
+  <tr><td data-l="Елемент">Іконки дій</td><td data-l="Як зроблено">корпоративна пошта, автопереклад сторінки (Google Translate), налаштування доступності; у кожної є <code>title</code> і <code>aria-label</code></td><td data-l="Правило">до 4 іконок, кожна з підписом для екранного читача</td></tr>
+  <tr><td data-l="Елемент">Мова</td><td data-l="Як зроблено">перемикач «Укр / Eng», активна мова на білій пігулці з синім текстом</td><td data-l="Правило">перемикач веде на ту саму сторінку іншою мовою</td></tr>
+  <tr><td data-l="Елемент">Вхід</td><td data-l="Як зроблено">«Увійти» з іконкою людини</td><td data-l="Правило">один пункт входу</td></tr>
+  <tr><td data-l="Елемент">Кнопка дії</td><td data-l="Як зроблено">пігулка «Кабінет KSU24»: фон #DBEAFE, текст #16325D, стрілка ↗, відкривається в новій вкладці</td><td data-l="Правило">одна кнопка дії, текст до 15 знаків <span class="src src--new">Розширення</span></td></tr>
+  <tr><td data-l="Елемент">Планшет (до 1024 px)</td><td data-l="Як зроблено">у кнопці «Кабінет KSU24» лишається тільки стрілка, підпис ховається</td><td data-l="Правило">кнопка дії має <code>aria-label</code>, бо без підпису вона німа</td></tr>
+  <tr><td data-l="Елемент">Телефон (до 720 px)</td><td data-l="Як зроблено">панель не переноситься на кілька рядків, а гортається вбік; поле пошуку розтягується</td><td data-l="Правило">порядок елементів той самий</td></tr>
+  <tr><td data-l="Елемент">Телефон (до 700 px)</td><td data-l="Як зроблено">ховаються соцмережі, пошта, «Увійти» і «Кабінет KSU24»; лишаються пошук, автопереклад, доступність і мова</td><td data-l="Правило">соцмережі на телефоні доступні у футері</td></tr>
+ </tbody></table>
+ <div class="dd">
+  <div class="do"><h4>Так</h4><ul><li>Іконка з підписом для екранного читача.</li><li>Перемикач мови веде на ту саму сторінку іншою мовою.</li></ul></div>
+  <div class="dont"><h4>Не так</h4><ul><li>Посилання на новини, події, факультети.</li><li>Кольорові логотипи соцмереж.</li><li>Друга кнопка дії поруч із «Кабінет KSU24».</li></ul></div>
+ </div>
+</article>
+
+<article class="page" id="p-menu" data-t="Головне меню" data-g="Структура сайту" data-d="Меню в шапці: розділи, підменю з групами, назви пунктів">
+ <span class="src src--sg">Стайлгайд</span> <span class="src src--new">Розширення</span>
+ <p class="lead">Головне меню стоїть у шапці в один рядок праворуч від назви. Підменю розділу відкривається під пунктом при наведенні або фокусі. Великі розділи мають підменю у дві колонки з заголовками груп. Меню будується з дерева сторінок, окремо його не верстають.</p>
+ <div class="demo"><div class="demo__bar"><b>Живий приклад: справжні розділи kspu.edu</b><span class="sp"></span>Натисніть на розділ</div>
+ <div class="demo__view demo__view--plain" style="padding:0"><div class="mock mock--menu" id="megaMock" style="border:0;border-radius:0">
+  <div class="m-hd zoomfit"><img src="img/logo-main-color.webp" alt=""><ul class="m-inl" id="megaTop" aria-label="Меню (макет)"></ul></div>
+  <div class="m-dd" id="megaDd" hidden></div>
+  <div class="m-page">Вміст сторінки…</div>
+ </div></div></div>
+ <p class="zoomfit-note">Фрагмент шапки: емблема і меню в справжніх розмірах. Назву університету з макета прибрано, щоб меню вмістилося в рядок; підменю показане без зменшення.</p>
+ <h2>Як меню зроблене на kspu.edu</h2>
+ <table class="stack"><thead><tr><th>Що</th><th>Значення</th></tr></thead><tbody>
+  <tr><td data-l="Що">Пункт верхнього рівня</td><td data-l="Значення"><code>--primary</code>, вага 600, 0.9rem, поруч маленька стрілка; на наведення фон синій 8 %</td></tr>
+  <tr><td data-l="Що">Підменю</td><td data-l="Значення">фон <code>--surface</code>, зверху лінія 3 px <code>--primary</code>, радіус знизу 12 px, тінь <code>--elevation-3</code>; ширина 300 px, з групами 600 px у дві колонки</td></tr>
+  <tr><td data-l="Що">Заголовок групи</td><td data-l="Значення">0.72rem, вага 700, великі літери, розрядка 0.08em, <code>--primary</code></td></tr>
+  <tr><td data-l="Що">Пункт підменю</td><td data-l="Значення">0.84rem, <code>--on-surface-variant</code>; у групах перед пунктом бурштинова крапка 4 px</td></tr>
+  <tr><td data-l="Що">Два останні розділи</td><td data-l="Значення">підменю вирівнюється по правому краю, щоб не вилізти за екран</td></tr>
+  <tr><td data-l="Що">До 1024 px</td><td data-l="Значення">кнопка «Меню» з трьома лініями; див. <a href="#menu-mobile">Меню на телефоні</a></td></tr>
+ </tbody></table>
+ <h2>Правила структури</h2>
+ <ol class="rules">
+  <li><b>До 8 розділів верхнього рівня.</b> Зараз їх 8: Університет, Освіта, Наука, Викладачу, Студенту, Прозорість, Абітурієнту, Контакти.</li>
+  <li><b>Назва розділу в 1–2 слова.</b> Розділи для аудиторій називаємо через «кому»: Студенту, Викладачу, Абітурієнту.</li>
+  <li><b>Групи в підменю.</b> Якщо в розділі більше 10 пунктів, ділимо їх на дві групи із заголовками, як в «Університеті»: «Керівництво та структура» і «Ідентичність, визнання та медіа».</li>
+  <li><b>Пункт меню до 60 знаків.</b> Довгі офіційні назви скорочуємо в меню, а повну назву пишемо в H1 сторінки. На kspu.edu є пункти довші за 60 знаків, їх варто скоротити. <span class="src src--new">Розширення</span></li>
+  <li><b>Тільки сторінки цього сайту.</b> Посилання на зовнішні сайти (МОН, Moodle) ставимо в контент або у <a href="#footer">футер</a>, не в меню.</li>
+  <li><b>Не дублювати.</b> Одна сторінка має один пункт меню. Якщо сторінка потрібна у двох розділах, у другому ставимо посилання в контенті.</li>
+ </ol>
+ <h2>Як додати сторінку в меню</h2>
+ <ol class="steps">
+  <li>Створіть сторінку в потрібній гілці дерева сторінок.</li>
+  <li>У властивостях сторінки увімкніть «Показувати в меню» і задайте коротку назву пункту українською та англійською.</li>
+  <li>Задайте порядок: важливіші пункти вище.</li>
+  <li>Перевірте меню на телефоні (див. <a href="#menu-mobile">Меню на телефоні</a>).</li>
+ </ol>
+</article>
+
+<article class="page" id="p-menu-mobile" data-t="Меню на телефоні" data-g="Структура сайту" data-d="Кнопка «Меню», список розділів, розгортання підменю">
+ <span class="src src--sg">Стайлгайд</span> <span class="src src--new">Розширення</span>
+ <p class="lead">До 1024 px меню ховається за кнопку «Меню» праворуч у шапці. Вона відкриває список розділів під шапкою, а стрілка біля розділу розгортає його підменю. Службова панель лишається над шапкою і гортається вбік.</p>
+ <div class="dd" style="align-items:start">
+  <div class="phone"><div class="m-ut m-ut--ph"><span class="srch">Пошук…</span><span class="ic ic--plain"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><span class="ic ic--plain"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="4.5" r="2.2"/><path d="M12 8c-3 0-5.6-.6-5.6-.6l-.5 1.9s2.6.7 4.6.8v3.4l-2.2 7.2 1.9.7 2-6.5h.6l2 6.5 1.9-.7-2.2-7.2V10c2-.1 4.6-.8 4.6-.8l-.5-1.9S15 8 12 8z"/></svg></span><span class="pill"><b>Укр</b><i>Eng</i></span></div>
+   <div class="m-hd" style="padding:7px 12px;gap:8px"><img src="img/logo-main-color.webp" alt="" style="width:40px;height:40px"><div><b style="font-size:13px;line-height:1.25">Херсонський державний університет</b></div><span class="sp"></span><button class="m-burger" id="phBtn" type="button" aria-expanded="false" aria-controls="phList"><i></i>Меню</button></div>
+   <div class="scr"><div class="m-mlist" id="phList" hidden></div><div style="padding:12px;font-size:13px;color:var(--on-surface-variant)">Новини університету…</div></div></div>
+  <div><h3 style="margin-top:0">Як зроблено на kspu.edu</h3><ol class="rules">
+   <li>Кнопка «Меню» з трьома лініями стоїть праворуч у шапці; коли меню відкрите, лінії стають хрестиком.</li>
+   <li>Список розділів відкривається під шапкою на всю ширину, з тінню <code>--elevation-2</code>, і гортається, якщо не вміщується.</li>
+   <li>Стрілка праворуч від розділу розгортає підменю. Підменю показане з відступом і сірою лінією зліва.</li>
+   <li>Службова панель над шапкою до 720 px не переноситься, а гортається вбік. До 700 px у ній лишаються тільки пошук, автопереклад, доступність і перемикач мови; соцмережі, пошта, «Увійти» і «Кабінет KSU24» ховаються.</li>
+   <li>До 560 px емблема 44 px, назва 0.92rem у два рядки, англійський рядок під назвою прихований.</li>
+  </ol>
+  <h3>Рекомендації <span class="src src--new">Розширення</span></h3><ol class="rules">
+   <li>Зона натискання кнопки і стрілок не менша за 44×44 px.</li>
+   <li>Меню закривається тією ж кнопкою і клавішею Esc, фокус повертається на кнопку.</li>
+   <li>Одночасно розгорнуте одне підменю, щоб список не ставав надто довгим.</li>
+  </ol></div>
+ </div>
+</article>
+
+<article class="page" id="p-sidebar" data-t="Бічна колонка і зміст сторінки" data-g="Структура сайту" data-d="Меню розділу, кнопки side-button, автоматичний зміст">
+ <span class="src src--sg">Стайлгайд</span>
+ <p class="lead">Бічна колонка показує меню поточного розділу, кнопки швидких дій і зміст довгої сторінки. Ліворуч у цьому гайді такий самий зміст.</p>
+ <h2>Кнопка бічної колонки</h2>
+ <p>Короткий напис до 3 слів і однотонна іконка. Біла кнопка з рамкою #16325D, справа скошена плашка з іконкою; при наведенні кнопка заливається #16325D. Мінімальна висота 112 px, у вузькій колонці (до 260 px) 96 px, тож довгий текст ламає вигляд.</p>
+ <div class="demo"><div class="demo__bar"><b>side-button</b><span class="sp"></span><button class="btn-mini" data-code>Код</button></div>
+  <div class="demo__view"><div class="row" style="align-items:flex-start"><div class="demo-col"><a class="side-button" href="#sidebar"><span class="side-button__label">Абітурієнт</span><span class="side-button__icon"><span class="ksu-icon" style="--icon:url(@@icons/school.svg)"></span></span></a></div><div class="demo-col"><a class="side-button" href="#sidebar"><span class="side-button__label">Розклад занять</span><span class="side-button__icon"><span class="ksu-icon" style="--icon:url(@@icons/calendar.svg)"></span></span></a></div></div></div>
+  <div class="demo__code"><pre><code>&lt;a class="side-button" href="[%PageID:775%]"&gt;
+  &lt;span class="side-button__label"&gt;Абітурієнт&lt;/span&gt;
+  &lt;span class="side-button__icon"&gt;&lt;svg&gt;&lt;use href="/images/icons.svg#i-school"/&gt;&lt;/svg&gt;&lt;/span&gt;
+&lt;/a&gt;</code></pre></div></div>
+ <h2>Зміст довгої сторінки</h2>
+ <p>Сайт сам перетворює блок у вузькій колонці на «Зміст», якщо в ньому щонайменше 4 посилання на якорі цієї сторінки. На телефоні зміст згортається в один рядок.</p>
+ <div class="codewrap"><pre><code>&lt;!-- блок у бічній колонці --&gt;
+&lt;p&gt;&lt;a href="#logo"&gt;Логотип&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="#colors"&gt;Кольори&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="#fonts"&gt;Шрифти&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="#templates"&gt;Шаблони&lt;/a&gt;&lt;/p&gt;
+
+&lt;!-- у тексті сторінки --&gt;
+&lt;h2 id="colors"&gt;Кольори&lt;/h2&gt;</code></pre></div>
+ <div class="note"><p>Ідентифікатори пишемо латиницею без пробілів. Якщо перелік має лишитися звичайним текстом, додайте всередину блока <code>data-toc="off"</code>.</p></div>
+ <h2>Порядок блоків у колонці <span class="src src--new">Розширення</span></h2>
+ <ol><li>Меню розділу (модуль Navigation).</li><li>Зміст сторінки, якщо сторінка довга.</li><li>Кнопки side-button, не більше 4.</li><li>Контакт відповідального підрозділу.</li></ol>
+</article>
+
+<article class="page" id="p-breadcrumbs" data-t="Хлібні крихти і заголовок сторінки" data-g="Структура сайту" data-d="Шлях до сторінки, H1, підзаголовок">
+ <span class="src src--new">Розширення</span>
+ <p class="lead">Над заголовком сторінки показуємо шлях від головної. Він допомагає зрозуміти, де людина, і повернутися на рівень вище.</p>
+ <div class="demo"><div class="demo__bar"><b>Заголовок сторінки</b></div><div class="demo__view demo__view--plain">
+  <nav class="breadcrumbs breadcrumbs--demo" aria-label="Хлібні крихти (приклад)"><ol><li><a href="#breadcrumbs">Головна</a></li><li><a href="#breadcrumbs">Абітурієнту</a></li><li aria-current="page">Приймальна комісія</li></ol></nav>
+  <h3 style="font-size:var(--fs-h1);font-weight:700;margin:.3em 0 .2em">Приймальна комісія</h3>
+  <p style="margin:0;color:var(--on-surface-variant)">Графік роботи, контакти і документи для вступу 2026.</p>
+ </div></div>
+ <h2>Як зроблено на kspu.edu <span class="src src--sg">Стайлгайд</span></h2>
+ <ul><li>Крихти стоять над вмістом сторінки, шрифт 0.72rem, сірий <code>--on-surface-variant</code>, розділювач «›» кольору <code>--outline</code>.</li><li>Посилання без підкреслення, на наведення стають синіми й підкресленими; поточна сторінка без посилання, вага 500.</li><li>До 1024 px крихти приховані: на планшеті й телефоні шлях показує меню розділу над вмістом.</li><li>Розмітка: <code>&lt;nav class="breadcrumbs"&gt;&lt;ol&gt;&lt;li&gt;…&lt;/li&gt;&lt;/ol&gt;&lt;/nav&gt;</code>, у поточного пункту <code>aria-current="page"</code>.</li></ul>
+ <h2>Правила</h2>
+ <ol class="rules">
+  <li>Крихти починаються з «Головна» і закінчуються назвою поточної сторінки без посилання.</li>
+  <li>Назва в крихтах збігається з пунктом меню. H1 може бути повнішим.</li>
+  <li>H1 один, збігається з заголовком вкладки браузера: «H1 — ХДУ».</li>
+  <li>Під H1 можна дати одне речення пояснення, сірим 16–18 px.</li>
+  <li>Для сторінок факультетів перший рівень крихт є назвою факультету. Так видно, чий це розділ.</li>
+ </ol>
+</article>
+
+<article class="page" id="p-footer" data-t="Футер" data-g="Структура сайту" data-d="Колонки футера, політики, контакти, як редагувати">
+ <span class="src src--sg">Стайлгайд</span> <span class="src src--new">Розширення</span>
+ <p class="lead">Футер є на кожній сторінці. Він дає контакти, важливі посилання і юридичну інформацію. Футер змінює тільки адміністратор.</p>
+ <div class="demo"><div class="demo__bar"><b>Футер kspu.edu</b><span class="sp"></span><button class="btn-mini" data-num="ftMock" aria-pressed="true">Номери</button></div>
+ <div class="demo__view demo__view--plain" style="padding:0">
+  <div class="m-ft show-n" id="ftMock" style="position:relative">
+   <div class="grid">
+    <div style="position:relative"><span class="callout-n" style="right:4px;top:-8px">1</span><div class="brand"><img src="img/logo-main-color.webp" alt="">Херсонський<br>державний університет</div><p style="color:#CBD5E1;font-size:12px">Понад століття безперервного розвитку.</p><p style="font-size:12px">webmaster@ksu.ks.ua</p></div>
+    <div style="position:relative"><span class="callout-n" style="right:4px;top:-8px">2</span><h5>Університет</h5><ul><li><a href="#footer">Про університет</a></li><li><a href="#footer">Керівництво</a></li><li><a href="#footer">Структура</a></li><li><a href="#footer">Нормативна база</a></li></ul></div>
+    <div><h5>Абітурієнту</h5><ul><li><a href="#footer">Приймальна комісія</a></li><li><a href="#footer">Зимовий вступ</a></li></ul></div>
+    <div><h5>Студенту</h5><ul><li><a href="#footer">Документи освітнього процесу</a></li><li><a href="#footer">Студентське самоврядування</a></li></ul></div>
+    <div style="position:relative"><span class="callout-n" style="right:4px;top:-8px">3</span><h5>Офіційні ресурси</h5><ul><li><a href="#footer">МОН України ↗</a></li><li><a href="#footer">Кіберполіція ↗</a></li><li><a href="#footer">Урядова гаряча лінія 1545</a></li></ul></div>
+   </div>
+   <div class="pol" style="position:relative"><span class="callout-n" style="left:-6px;top:4px">4</span><a href="#footer" style="margin-left:22px">Редакційна політика</a><a href="#footer">Конфіденційність</a><a href="#footer">Умови користування</a><a href="#footer">Cookie</a><a href="#footer">Повідомити про вразливість</a></div>
+   <div class="bot" style="position:relative"><span class="callout-n" style="left:-6px;top:4px">5</span><span style="margin-left:22px">© 1917–2026 Херсонський державний університет</span><span>вул. Шевченка, 14, м. Івано-Франківськ, 76018</span><span>+38 (096) 31-02-636</span><span>office@ksu.ks.ua</span><span class="soc"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m21.9 4.3-3 15.1c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.6L18.5 7c.4-.3-.1-.5-.6-.2L7.6 13.3l-4.4-1.4c-1-.3-1-1 .2-1.4l17.2-6.6c.8-.3 1.5.2 1.3.4Z"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.6c-.3-1-1.1-1.8-2.1-2C18.6 4 12 4 12 4s-6.6 0-8.4.4c-1 .3-1.8 1-2.1 2C1 8.2 1 12 1 12s0 3.9.5 5.6c.3 1 1.1 1.8 2.1 2 1.8.4 8.4.4 8.4.4s6.6 0 8.4-.4c1-.3 1.8-1 2.1-2 .5-1.7.5-5.6.5-5.6ZM9.8 15.5v-7l6 3.5-6 3.5Z"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.5 8.5H3.8V21h2.7V8.5ZM5.1 7.3a1.6 1.6 0 1 0 0-3.3 1.6 1.6 0 0 0 0 3.3ZM21 13.9c0-3-1.6-4.4-3.8-4.4-1.7 0-2.5 1-3 1.6V8.5h-2.7V21h2.7v-6.2c0-1.6.9-2.5 2.1-2.5 1.2 0 1.9.8 1.9 2.5V21H21v-7.1Z"/></svg></span></span></div>
+  </div>
+ </div></div>
+ <ul class="legend">
+  <li><b class="n">1</b><span><b>Бренд-колонка.</b> Емблема 60 px на білому колі і назва у два рядки, одне речення про університет, контакт вебмайстра.</span></li>
+  <li><b class="n">2</b><span><b>Колонки для аудиторій.</b> Університет, Абітурієнту, Студенту. Заголовок колонки H2 футера, до 8 посилань.</span></li>
+  <li><b class="n">3</b><span><b>Офіційні ресурси.</b> Зовнішні державні сайти і гарячі лінії. Тут дозволені зовнішні посилання.</span></li>
+  <li><b class="n">4</b><span><b>Політики.</b> Редакційна політика, конфіденційність, умови, cookie, повідомлення про вразливість. Обов'язкові на кожній сторінці.</span></li>
+  <li><b class="n">5</b><span><b>Нижній рядок.</b> Копірайт, адреса, телефон, пошта, соцмережі. Телефон і пошта є посиланнями <code>tel:</code> і <code>mailto:</code>.</span></li>
+ </ul>
+ <h2>Правила футера</h2>
+ <ol class="rules">
+  <li>Фон футера <code>--on-primary-container</code> #0F2042, текст #CBD5E1, посилання #E2E8F0, заголовки колонок білі 0.95rem. Такий самий фон у службової панелі.</li>
+  <li>Не більше 4 колонок посилань і не більше 8 посилань у колонці.</li>
+  <li>Футер не дублює меню цілком. Сюди йдуть сторінки, які шукають «внизу»: документи, контакти, політики.</li>
+  <li>Логотип у футері той самий головний кольоровий. На темному фоні допустима біла лінійна версія або кольорова на білій підкладці.</li>
+  <li>Рік у копірайті «1917–поточний» оновлюється автоматично.</li>
+  <li>Над футером може стояти <a href="#prefooter">стрічка сервісів</a>. Інших блоків між контентом і футером немає.</li>
+ </ol>
+</article>
+
+<article class="page" id="p-prefooter" data-t="Стрічка сервісів і глобальне оголошення" data-g="Структура сайту" data-d="Блоки, що з'являються на всіх сторінках">
+ <span class="src src--sg">Стайлгайд</span>
+ <h2 style="margin-top:.4em">Стрічка сервісів над футером</h2>
+ <p>Нескінченний слайдер логотипів сервісів для студентів і викладачів. Показується внизу кожної сторінки на всю ширину екрана. Наповнює адміністратор: адмінка → «🎞 Стрічка сервісів».</p>
+ <div class="demo"><div class="demo__bar"><b>Приклад</b></div><section class="services-strip" aria-label="Сервіси (приклад)" style="margin-top:0"><div class="services-strip__viewport"><div class="services-strip__track"><ul class="services-strip__group"><li class="services-strip__item"><a class="services-strip__link" href="#prefooter"><span class="services-strip__name">KSU24</span></a></li><li class="services-strip__item"><a class="services-strip__link" href="#prefooter"><span class="services-strip__name">Moodle</span></a></li><li class="services-strip__item"><a class="services-strip__link" href="#prefooter"><span class="services-strip__name">Пошта</span></a></li><li class="services-strip__item"><a class="services-strip__link" href="#prefooter"><span class="services-strip__name">Розклад</span></a></li><li class="services-strip__item"><a class="services-strip__link" href="#prefooter"><span class="services-strip__name">Бібліотека</span></a></li><li class="services-strip__item"><a class="services-strip__link" href="#prefooter"><span class="services-strip__name">Репозитарій</span></a></li><li class="services-strip__item"><a class="services-strip__link" href="#prefooter"><span class="services-strip__name">Zoom</span></a></li></ul><ul class="services-strip__group" aria-hidden="true"><li class="services-strip__item"><a class="services-strip__link" href="#prefooter" tabindex="-1"><span class="services-strip__name">KSU24</span></a></li><li class="services-strip__item"><a class="services-strip__link" href="#prefooter" tabindex="-1"><span class="services-strip__name">Moodle</span></a></li><li class="services-strip__item"><a class="services-strip__link" href="#prefooter" tabindex="-1"><span class="services-strip__name">Пошта</span></a></li><li class="services-strip__item"><a class="services-strip__link" href="#prefooter" tabindex="-1"><span class="services-strip__name">Розклад</span></a></li><li class="services-strip__item"><a class="services-strip__link" href="#prefooter" tabindex="-1"><span class="services-strip__name">Бібліотека</span></a></li><li class="services-strip__item"><a class="services-strip__link" href="#prefooter" tabindex="-1"><span class="services-strip__name">Репозитарій</span></a></li><li class="services-strip__item"><a class="services-strip__link" href="#prefooter" tabindex="-1"><span class="services-strip__name">Zoom</span></a></li></ul></div></div></section></div>
+ <ul>
+  <li>Логотип сервісу: прозорий PNG або SVG висотою від 80 px. У стрічці 46 px, на телефоні 32 px, ширина до 230 px.</li>
+  <li>Логотипи знебарвлені, на наведення стають кольоровими. Наведення і фокус зупиняють рух.</li>
+  <li>Якщо в системі ввімкнено «зменшити рух», стрічка стоїть і гортається вручну.</li>
+ </ul>
+ <h2>Глобальне оголошення <span class="src src--new">Розширення</span></h2>
+ <p>Одна смуга над шапкою для термінових повідомлень на всьому сайті: тривога, зміна розкладу, технічні роботи.</p>
+ <div class="demo"><div class="global-msg" id="gmsg">⚠ Через повітряну тривогу заняття 12 грудня проходять дистанційно. <a href="#prefooter">Деталі</a><button class="btn-mini" style="margin-left:auto" onclick="this.parentElement.style.display='none'">Закрити</button></div><div style="padding:14px;color:var(--on-surface-variant);font-size:14px">Шапка і сторінка…</div></div>
+ <ol class="rules"><li>Одне оголошення за раз, одне-два речення і одне посилання.</li><li>Має дату завершення і знімається автоматично.</li><li>Не використовується для реклами подій. Для них є банер на головній.</li></ol>
+</article>
+
+<article class="page" id="p-links" data-t="Посилання" data-g="Структура сайту" data-d="Як назвати посилання, внутрішні посилання, перевірка тексту">
+ <span class="src src--sg">Стайлгайд</span> <span class="src src--new">Розширення</span>
+ <p class="lead">Текст посилання має пояснювати, куди воно веде. Людина з екранним читачем часто слухає тільки список посилань, тому «тут» і «детальніше» нічого їй не кажуть.</p>
+ <h2>Правила тексту посилання</h2>
+ <ol class="rules">
+  <li>Посилання починається з дієслова або називає сторінку: «Подати заяву», «Розклад сесії».</li>
+  <li>Без «тут», «за посиланням», «детальніше», «читати далі», якщо поруч немає контексту.</li>
+  <li>Не вставляти голу адресу <code>https://…</code> у текст. Підписуйте посилання: «ORCID», «Google Scholar».</li>
+  <li>Посилання на документ є назвою документа, а не ім'ям файлу.</li>
+  <li>Однакові тексти посилань на сторінці ведуть на одну адресу.</li>
+ </ol>
+ <h2>Перевірте текст посилання</h2>
+ <div class="ctrl"><label style="flex:1">Текст посилання <input class="inp" id="lkIn" style="flex:1;min-width:220px" value="детальніше тут"></label></div>
+ <ul class="linkcheck" id="lkOut"></ul>
+ <h2>Внутрішні посилання</h2>
+ <p>Посилання на сторінки сайту вставляємо через кнопку посилання в редакторі. Почніть вводити назву сторінки і оберіть її зі списку. Сайт збереже токен <code>[%PageID:номер%]</code>, і посилання не зламається після перейменування сторінки.</p>
+ <h2>Посилання на розділ сторінки</h2>
+ <p>Дайте заголовку <code>id</code> латиницею і посилайтеся на <code>#id</code>. Так роблять зміст сторінки (див. <a href="#sidebar">Бічна колонка</a>).</p>
+ <div class="codewrap"><pre><code>&lt;h2 id="documents"&gt;Документи&lt;/h2&gt;
+…
+&lt;a href="#documents"&gt;Перелік документів&lt;/a&gt;</code></pre></div>
+</article>
+
+<article class="page" id="p-external" data-t="Зовнішні посилання, файли, пошта" data-g="Структура сайту" data-d="Нова вкладка, позначка, mailto і tel, посилання на файли">
+ <span class="src src--sg">Стайлгайд</span> <span class="src src--new">Розширення</span>
+ <table class="stack"><thead><tr><th>Тип</th><th>Як оформити</th><th>Нова вкладка</th></tr></thead><tbody>
+  <tr><td>Сторінка kspu.edu</td><td>Токен <code>[%PageID%]</code></td><td>Ні</td></tr>
+  <tr><td>Зовнішній сайт</td><td><code>target="_blank" rel="noopener"</code>, позначка ↗</td><td>Так</td></tr>
+  <tr><td>Файл (PDF)</td><td>Компонент <a href="#docs">ksu-file</a> або doc-list з типом і розміром</td><td>Так</td></tr>
+  <tr><td>Пошта</td><td><code>mailto:</code>, текстом сама адреса</td><td>—</td></tr>
+  <tr><td>Телефон</td><td><code>tel:+380…</code>, текстом номер у форматі +38 (096) 123-45-67</td><td>—</td></tr>
+  <tr><td>Google Drive / Docs</td><td>Тільки з доступом «для всіх, хто має посилання», з назвою документа</td><td>Так</td></tr>
+ </tbody></table>
+ <div class="demo"><div class="demo__bar"><b>Приклади</b><span class="sp"></span><button class="btn-mini" data-code>Код</button></div>
+ <div class="demo__view demo__view--plain">
+  <p><a class="ext" href="https://mon.gov.ua/" target="_blank" rel="noopener">Міністерство освіти і науки України</a></p>
+  <p>Пошта: <a href="mailto:office@ksu.ks.ua">office@ksu.ks.ua</a> · Телефон: <a href="tel:+380963102636">+38 (096) 31-02-636</a></p>
+  <p><a href="https://orcid.org/" target="_blank" rel="noopener" class="ext">ORCID</a> · <a href="https://scholar.google.com/" target="_blank" rel="noopener" class="ext">Google Scholar</a></p>
+ </div>
+ <div class="demo__code"><pre><code>&lt;a href="https://mon.gov.ua/" target="_blank" rel="noopener"&gt;Міністерство освіти і науки України&lt;/a&gt;
+&lt;a href="mailto:office@ksu.ks.ua"&gt;office@ksu.ks.ua&lt;/a&gt;
+&lt;a href="tel:+380963102636"&gt;+38 (096) 31-02-636&lt;/a&gt;</code></pre></div></div>
+ <div class="note note--err"><p>Посилання на російські ресурси і сервіси (.ru) сайт автоматично вирізає. Не ставте їх і в зовнішніх матеріалах.</p></div>
+</article>
+
+<!-- =================== КОМПОНЕНТИ =================== -->
+<article class="page" id="p-buttons" data-t="Кнопки" data-g="Компоненти" data-d="CTA, другорядна, текстова, стани">
+ <span class="src src--sg">Стайлгайд</span>
+ <p class="lead">Кнопка запускає дію, посилання веде на сторінку. Напис на кнопці є дієсловом: «Подати заяву», «Переглянути розклад».</p>
+ <div class="demo"><div class="demo__bar"><b>Варіанти</b><span class="sp"></span><button class="btn-mini" data-code>Код</button></div>
+ <div class="demo__view"><div class="row" style="align-items:center"><a class="btn-cta" href="#buttons">Подати заяву</a><a class="btn-outline-light" href="#buttons">Другорядна дія</a><a class="news-item__more" href="#buttons">Текстова кнопка</a></div></div>
+ <div class="demo__code"><pre><code>&lt;a class="btn-cta" href="[%PageID:номер%]"&gt;Подати заяву&lt;/a&gt;
+&lt;a class="btn-outline-light" href="[%PageID:номер%]"&gt;Другорядна дія&lt;/a&gt;
+&lt;a class="news-item__more" href="[%PageID:номер%]"&gt;Текстова кнопка&lt;/a&gt;</code></pre></div></div>
+ <p style="font-size:14px">Класи взято з офіційного стайлгайду (розділ 3) і перевірено в CSS kspu.edu: <code>btn-cta</code>, <code>btn-outline-light</code>; текстова кнопка в офіційному прикладі є посиланням <code>news-item__more</code>. Інших класів кнопок у темі немає, тож не вигадуйте свої.</p>
+ <table class="stack"><thead><tr><th>Тип</th><th>Вигляд</th><th>Коли</th></tr></thead><tbody>
+  <tr><td>CTA <code>btn-cta</code></td><td>Фон <code>--cta</code> #F59E0B, текст <code>--on-cta</code> #1E293B, 14 px, вага 600, відступи 0.55rem × 1.3rem, радіус <code>--shape-full</code> (пігулка). Наведення: фон <code>--cta-hover</code> #D97706, підйом на 1 px</td><td>Головна дія екрана, одна на екран</td></tr>
+  <tr><td>Другорядна <code>btn-outline-light</code></td><td>Прозора, рамка 1.5 px <code>--primary</code>, синій текст, 14 px, вага 500, радіус пігулки. Наведення: легка синя заливка 8 %</td><td>Альтернативна дія поруч із CTA</td></tr>
+  <tr><td>Текстова <code>news-item__more</code></td><td>Звичайне посилання: окремих стилів для класу в темі немає, в офіційному прикладі колір задано <code>var(--primary)</code></td><td>Третьорядні дії: «Показати все», «Усі новини →»</td></tr>
+ </tbody></table>
+ <div class="note"><p><b>Радіус: сайт і зовнішні матеріали.</b> Дизайн-гайд для ШІ (розділ 16 офіційного стайлгайду) називає для кнопок радіус 8 px. На самому сайті <code>btn-cta</code> і <code>btn-outline-light</code> мають радіус <code>--shape-full</code> (999 px), тобто форму пігулки. Для сторінок kspu.edu беріть класи теми. Для банерів, афіш і презентацій застосовуйте 8 px з дизайн-гайду.</p></div>
+ <ol class="rules"><li>Не більше однієї CTA на екран.</li><li>Мінімальна висота 44 px, щоб влучити пальцем. На телефоні тема сама робить кнопки головної вищими (2.75rem).</li><li>Напис до 3 слів, без крапки і без усіх великих літер.</li><li>Стан фокусу видно: на kspu.edu це синя рамка 3 px (<code>--primary</code>) з відступом 2 px.</li></ol>
+</article>
+
+<article class="page" id="p-cards" data-t="Картки: новина, особа, подія" data-g="Компоненти" data-d="Картки стрічки новин, person-card, ksu-event">
+ <span class="src src--sg">Стайлгайд</span> <span class="src src--new">Розширення</span>
+ <h2 style="margin-top:.4em">Новина у стрічці</h2>
+ <p>Публікуємо через модуль новин. Фото береться з поля «Фото новини» або з першого зображення в описі. Анонс до трьох рядків, далі текст обрізається.</p>
+<div class="demo"><div class="demo__bar"><b>news-item</b> (картку будує модуль новин)</div><div class="demo__view demo__view--plain">
+  <article class="news-item"><a class="news-item__thumb-link" href="#cards" tabindex="-1" aria-hidden="true"><img class="news-item__thumb" src="img/photo-1.svg" alt="" width="168" height="112"></a><div class="news-item__body"><h3 class="news-item__title"><a href="#cards">Студенти ХДУ перемогли у всеукраїнській олімпіаді з програмування</a></h3><div class="news-item__description">Команда факультету цифрових технологій посіла перше місце серед 40 університетів. Розповідаємо, як готувались.</div><div class="news-item__meta"><time datetime="2026-11-20">20 листопада 2026</time><span class="news-item__views">👁 123</span></div></div></article>
+  <article class="news-item"><a class="news-item__thumb-link" href="#cards" tabindex="-1" aria-hidden="true"><img class="news-item__thumb" src="img/photo-2.svg" alt="" width="168" height="112"></a><div class="news-item__body"><h3 class="news-item__title"><a href="#cards">Відкрито реєстрацію на зимовий вступ</a></h3><div class="news-item__description">Приймання документів триває до 20 грудня. Перелік спеціальностей і умови на сторінці приймальної комісії.</div><div class="news-item__meta"><time datetime="2026-12-03">3 грудня 2026</time><span class="news-item__views">👁 87</span></div></div></article>
+ </div></div>
+ <p style="font-size:13px;color:var(--on-surface-variant)">Новини в прикладах вигадані.</p>
+ <h2>Картка особи</h2>
+ <div class="demo"><div class="demo__bar"><b>person-card</b><span class="sp"></span><button class="btn-mini" data-code>Код</button></div>
+ <div class="demo__view"><ul class="person-list"><li class="person-card"><img src="img/portrait.svg" alt="Фото: Прізвище Ім'я По батькові (умовне)" width="132" height="132"><p class="person-card__name"><a href="#cards">Прізвище Ім'я По батькові</a></p><p class="person-card__role">Ректор, доктор наук, професор</p><p class="person-card__bio">Член-кореспондент НАПН України, заслужений працівник освіти України.</p><div class="person-card__contacts"><a href="tel:+380961234567">+38 (096) 123-45-67</a><a href="mailto:example@ksu.ks.ua">example@ksu.ks.ua</a></div></li></ul></div>
+ <div class="demo__code"><pre><code>&lt;ul class="person-list"&gt;
+  &lt;li class="person-card"&gt;
+    &lt;img src="/FileDownload.ashx?id={guid}&amp;width=300&amp;height=300" alt="Фото: ПІБ" /&gt;
+    &lt;p class="person-card__name"&gt;&lt;a href="[%PageID:номер%]"&gt;Прізвище Ім'я По батькові&lt;/a&gt;&lt;/p&gt;
+    &lt;p class="person-card__role"&gt;Посада, ступінь, звання&lt;/p&gt;
+    &lt;p class="person-card__bio"&gt;1–3 речення біографії.&lt;/p&gt;
+    &lt;div class="person-card__contacts"&gt;
+      &lt;a href="tel:+380961234567"&gt;+38 (096) 123-45-67&lt;/a&gt;
+      &lt;a href="mailto:name@ksu.ks.ua"&gt;name@ksu.ks.ua&lt;/a&gt;
+    &lt;/div&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;</code></pre></div></div>
+ <h2>Картка події <span class="src src--new">Розширення</span></h2>
+ <div class="demo"><div class="demo__bar"><b>ksu-event</b><span class="sp"></span><button class="btn-mini" data-code>Код</button></div>
+ <div class="demo__view"><div class="ksu-event"><div class="ksu-event__date"><b>18</b><small>груд</small></div><div><h4><a href="#cards">День відкритих дверей</a></h4><p>18 грудня 2026, 11:00–13:00 · онлайн, Zoom</p><p>Розкажемо про спеціальності, вступ і гуртожиток.</p></div></div></div>
+ <div class="demo__code"><pre><code>&lt;div class="ksu-event"&gt;
+  &lt;div class="ksu-event__date"&gt;&lt;b&gt;18&lt;/b&gt;&lt;small&gt;груд&lt;/small&gt;&lt;/div&gt;
+  &lt;div&gt;
+    &lt;h3&gt;&lt;a href="[%PageID:номер%]"&gt;Назва події&lt;/a&gt;&lt;/h3&gt;
+    &lt;p&gt;18 грудня 2026, 11:00–13:00 · місце або онлайн&lt;/p&gt;
+    &lt;p&gt;Одне речення опису.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre></div></div>
+</article>
+
+<article class="page" id="p-stats" data-t="Картки статистики" data-g="Компоненти" data-d="Цифри університету на головній і в розділах">
+ <span class="src src--new">Розширення</span>
+ <p class="lead">Картка статистики показує одну цифру і її підпис. Підходить для головної, сторінки «Про університет», звітів.</p>
+ <div class="demo"><div class="demo__bar"><b>ksu-stats</b><span class="sp"></span><button class="btn-mini" data-code>Код</button></div>
+ <div class="demo__view"><div class="ksu-stats"><div class="ksu-stat"><b>1917</b><span>рік заснування</span></div><div class="ksu-stat"><b>5</b><span>факультетів</span></div><div class="ksu-stat"><b>2</b><span>фахові коледжі</span></div><div class="ksu-stat ksu-stat--cta"><b>100+</b><span>років історії</span></div></div></div>
+ <div class="demo__code"><pre><code>&lt;div class="ksu-stats"&gt;
+  &lt;div class="ksu-stat"&gt;&lt;b&gt;1917&lt;/b&gt;&lt;span&gt;рік заснування&lt;/span&gt;&lt;/div&gt;
+  &lt;div class="ksu-stat"&gt;&lt;b&gt;5&lt;/b&gt;&lt;span&gt;факультетів&lt;/span&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre></div></div>
+ <ol class="rules"><li>Від 2 до 4 карток в ряду.</li><li>Цифра без зайвих знаків. Одиниці пишемо в підписі.</li><li>Бурштинова смуга тільки на одній картці, найважливішій.</li><li>Кожна цифра має джерело і дату оновлення в тексті сторінки.</li></ol>
+</article>
+
+<article class="page" id="p-banners" data-t="Банери і заголовок-банер" data-g="Компоненти" data-d="Банер у контенті, банер сторінки, розміри">
+ <span class="src src--sg">Стайлгайд</span> <span class="src src--new">Розширення</span>
+ <p class="lead">Банер привертає увагу до однієї дії або події. Текст банера пишемо в розмітці, у картинку його не вшиваємо.</p>
+ <div class="demo"><div class="demo__bar"><b>ksu-banner</b><span class="sp"></span><button class="btn-mini" data-code>Код</button></div>
+ <div class="demo__view"><div class="ksu-banner"><div class="ksu-banner__body"><h3>Вступ 2026: подай документи онлайн</h3><p>Приймання заяв на бакалаврат триває до 31 липня.</p><a class="btn-cta" href="#banners">Подати заяву</a></div></div></div>
+ <div class="demo__code"><pre><code>&lt;section class="ksu-banner" style="background-image:url([%FileID:{guid}%])"&gt;
+  &lt;div class="ksu-banner__body"&gt;
+    &lt;h2&gt;Вступ 2026: подай документи онлайн&lt;/h2&gt;
+    &lt;p&gt;Приймання заяв триває до 31 липня.&lt;/p&gt;
+    &lt;a class="btn-cta" href="[%PageID:номер%]"&gt;Подати заяву&lt;/a&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre></div></div>
+ <h2>Заголовок-банер сторінки</h2>
+ <div class="title-banner"><nav class="crumb-demo"><a href="#banners">Головна</a> › <a href="#banners">Наука</a></nav><h3>Наукові конференції</h3></div>
+ <h2>Розміри</h2>
+ <table class="stack"><thead><tr><th>Банер</th><th>Пропорція</th><th>Мінімум</th></tr></thead><tbody>
+  <tr><td>Банер у контенті</td><td>16:9 або ширше, до 4:1</td><td>1200 px завширшки</td></tr>
+  <tr><td>Слайдер на головній</td><td>30:11</td><td>2400×880 px</td></tr>
+  <tr><td>Обкладинка новини / OG</td><td>16:9 (OG 1200×630)</td><td>1200×675 px</td></tr>
+ </tbody></table>
+ <ol class="rules"><li>Ключовий напис не менше 24 px у масштабі 1200 px.</li><li>Текст на фото тільки на затемненні 40–55% білим кольором.</li><li>Емблема ХДУ на банері в лівому верхньому або нижньому куті, з охоронним полем (див. <a href="#logo-placement">Розміщення</a>).</li><li>Банер веде на сторінку сайту, а не на файл.</li></ol>
+</article>
+
+<article class="page" id="p-docs" data-t="Документи і файли" data-g="Компоненти" data-d="doc-list, ksu-file, вимоги до PDF">
+ <span class="src src--sg">Стайлгайд</span>
+ <p class="lead">Публічні документи публікуємо в PDF. Посилання називається людською назвою документа, поруч мета-рядок з номером, датою і типом.</p>
+ <div class="demo"><div class="demo__bar"><b>doc-list</b><span class="sp"></span><button class="btn-mini" data-code>Код</button></div>
+ <div class="demo__view demo__view--plain"><ul class="doc-list"><li><a href="#docs">Положення про організацію освітнього процесу</a><span class="doc-meta">наказ № 123-Д від 01.09.2025 · PDF</span></li><li><a href="#docs">Стратегія розвитку університету 2025–2030</a><span class="doc-meta">протокол № 2 від 15.10.2025 · PDF</span></li></ul></div>
+ <div class="demo__code"><pre><code>&lt;ul class="doc-list"&gt;
+  &lt;li&gt;
+    &lt;a href="[%FileID:guid%]"&gt;Назва документа&lt;/a&gt;
+    &lt;span class="doc-meta"&gt;наказ № 123-Д від 01.09.2026 · PDF&lt;/span&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;</code></pre></div></div>
+ <div class="demo"><div class="demo__bar"><b>ksu-file</b> (вставляє кнопка «📎 Файл»)</div>
+ <div class="demo__view demo__view--plain"><a class="ksu-file" href="#docs"><span class="ksu-icon ksu-file__icon" style="--icon:url(@@icons/file-type-pdf.svg)"></span><span class="ksu-file__body"><span class="ksu-file__name">Положення про стипендії 2026</span><span class="ksu-file__meta">PDF · 1,2 МБ</span></span><span class="ksu-icon ksu-file__dl" style="--icon:url(@@icons/download.svg)"></span></a></div></div>
+ <ul><li>Формат PDF. DOC/DOCX тільки для бланків, які треба заповнити.</li><li>Скан 150–200 dpi, чорно-білий або відтінки сірого, до 10 МБ.</li><li>Назва посилання не «тут» і не «Polozhennya_final2.pdf».</li></ul>
+</article>
+
+<article class="page" id="p-tables" data-t="Таблиці" data-g="Компоненти" data-d="Таблиці даних, а не макета">
+ <span class="src src--sg">Стайлгайд</span>
+ <p class="lead">Таблиці тільки для даних. Сторінки таблицями не верстаємо. Широку таблицю сайт сам загорне в блок з горизонтальною прокруткою.</p>
+ <div class="demo"><div class="demo__bar"><b>Таблиця даних</b><span class="sp"></span><button class="btn-mini" data-code>Код</button></div>
+ <div class="demo__view demo__view--plain"><table class="stack"><thead><tr><th>Спеціальність</th><th>Рівень</th><th>Форма</th></tr></thead><tbody><tr><td>Комп'ютерні науки</td><td>Бакалавр</td><td>Денна</td></tr><tr><td>Журналістика</td><td>Магістр</td><td>Заочна</td></tr></tbody></table></div>
+ <div class="demo__code"><pre><code>&lt;table&gt;
+  &lt;thead&gt;&lt;tr&gt;&lt;th&gt;Колонка 1&lt;/th&gt;&lt;th&gt;Колонка 2&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+  &lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Значення&lt;/td&gt;&lt;td&gt;Значення&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;
+&lt;/table&gt;</code></pre></div></div>
+ <ol class="rules"><li>Перший рядок є заголовками <code>&lt;th&gt;</code>.</li><li>Без об'єднаних клітинок, якщо можна обійтись.</li><li>Числа вирівнюємо праворуч, одиниці в заголовку колонки.</li><li>Переліки «логотип + текст» робимо через <code>media-row</code>, не таблицею.</li></ol>
+</article>
+
+<article class="page" id="p-accordion" data-t="Акордеон і вкладки" data-g="Компоненти" data-d="FAQ, розгортання, вкладки">
+ <span class="src src--sg">Стайлгайд</span> <span class="src src--new">Розширення</span>
+ <h2 style="margin-top:.4em">FAQ-акордеон</h2>
+ <p>Для сторінок «Часті питання», умов вступу, пояснень процедур. Редактор → кнопка «❓ FAQ». Розмітка FAQPage для Google додається автоматично.</p>
+ <div class="demo"><div class="demo__bar"><b>ksu-faq</b><span class="sp"></span><button class="btn-mini" data-code>Код</button></div>
+ <div class="demo__view demo__view--plain"><div class="ksu-faq"><details><summary>Як подати документи на вступ?</summary><p>Через електронний кабінет вступника або особисто в приймальній комісії.</p></details><details><summary>Чи можна навчатися дистанційно?</summary><p>Так, для більшості освітніх програм доступна змішана форма.</p></details></div></div>
+ <div class="demo__code"><pre><code>&lt;div class="ksu-faq"&gt;
+  &lt;details&gt;
+    &lt;summary&gt;Питання?&lt;/summary&gt;
+    &lt;p&gt;Відповідь.&lt;/p&gt;
+  &lt;/details&gt;
+&lt;/div&gt;</code></pre></div></div>
+ <h2>Вкладки <span class="src src--new">Розширення</span></h2>
+ <p>Вкладки для рівноцінних варіантів одного змісту: бакалавр / магістр / аспірантура. Якщо людині треба бачити все одразу, вкладки не потрібні.</p>
+ <div class="demo"><div class="demo__bar"><b>ksu-tabs</b></div>
+ <div class="demo__view demo__view--plain"><div class="ksu-tabs" id="tabsDemo"><div role="tablist" aria-label="Рівень освіти"><button role="tab" aria-selected="true" aria-controls="tp1" id="tb1">Бакалавр</button><button role="tab" aria-selected="false" aria-controls="tp2" id="tb2" tabindex="-1">Магістр</button><button role="tab" aria-selected="false" aria-controls="tp3" id="tb3" tabindex="-1">Аспірантура</button></div>
+ <div role="tabpanel" id="tp1" aria-labelledby="tb1">Вступ на основі НМТ. Приймання заяв з 1 липня.</div><div role="tabpanel" id="tp2" aria-labelledby="tb2" hidden>Вступ на основі ЄВІ та фахового іспиту.</div><div role="tabpanel" id="tp3" aria-labelledby="tb3" hidden>Вступний іспит зі спеціальності та іноземної мови.</div></div></div></div>
+ <ol class="rules"><li>Від 2 до 5 вкладок, назва в 1–2 слова.</li><li>Перемикаються стрілками клавіатури.</li><li>На телефоні вкладки переносяться в рядки, не ховаються.</li></ol>
+</article>
+
+<article class="page" id="p-alerts" data-t="Плашки-повідомлення" data-g="Компоненти" data-d="Інформація, попередження, помилка, успіх">
+ <span class="src src--new">Розширення</span>
+ <p class="lead">Плашка виділяє важливе в тексті сторінки. Кольори тільки зі світлих контейнерів палітри. Тип плашки дублюється іконкою, не тільки кольором.</p>
+ <div class="demo"><div class="demo__bar"><b>ksu-alert</b><span class="sp"></span><button class="btn-mini" data-code>Код</button></div>
+ <div class="demo__view demo__view--plain">
+  <div class="ksu-alert ksu-alert--info" role="note"><span class="ksu-alert__i">i</span><p><b>До уваги.</b> Розклад сесії оновлено 5 грудня.</p></div>
+  <div class="ksu-alert ksu-alert--warn" role="note"><span class="ksu-alert__i">!</span><p><b>Термін спливає.</b> Заяви на поселення приймаються до 15 грудня.</p></div>
+  <div class="ksu-alert ksu-alert--err" role="alert"><span class="ksu-alert__i">✕</span><p><b>Сервіс недоступний.</b> KSU24 на технічних роботах до 18:00.</p><button class="x" aria-label="Закрити" onclick="this.parentElement.remove()">×</button></div>
+  <div class="ksu-alert ksu-alert--ok" role="status"><span class="ksu-alert__i">✓</span><p><b>Заяву прийнято.</b> Відповідь прийде на корпоративну пошту.</p></div>
+ </div>
+ <div class="demo__code"><pre><code>&lt;div class="ksu-alert ksu-alert--info"&gt;
+  &lt;span class="ksu-alert__i"&gt;i&lt;/span&gt;
+  &lt;p&gt;&lt;b&gt;До уваги.&lt;/b&gt; Текст повідомлення.&lt;/p&gt;
+&lt;/div&gt;
+&lt;!-- --warn, --err, --ok --&gt;</code></pre></div></div>
+ <ol class="rules"><li>Не більше двох плашок на сторінці.</li><li>Червона тільки для помилок і недоступності сервісів.</li><li>Перше слово жирним називає суть.</li></ol>
+</article>
+
+<article class="page" id="p-gallery" data-t="Галерея і слайдер" data-g="Компоненти" data-d="Кілька фото, лайтбокс, карусель">
+ <span class="src src--sg">Стайлгайд</span>
+ <p class="lead">Серію фото від трьох штук оформлюємо галереєю з лайтбоксом, а не картинками підряд у тексті. Натисніть фото, щоб відкрити.</p>
+ <div class="demo"><div class="demo__bar"><b>ksu-gallery</b><span class="sp"></span><button class="btn-mini" data-code>Код</button></div>
+ <div class="demo__view demo__view--plain"><div class="ksu-gallery" id="gal"></div></div>
+ <div class="demo__code"><pre><code>&lt;div class="ksu-gallery"&gt;
+  &lt;figure class="ksu-gallery__item"&gt;
+    &lt;a class="ksu-zoom" href="/FileDownload.ashx?id={guid}"&gt;
+      &lt;img src="/FileDownload.ashx?id={guid}&amp;width=400&amp;height=300" alt="" loading="lazy" /&gt;
+    &lt;/a&gt;
+  &lt;/figure&gt;
+&lt;/div&gt;</code></pre></div></div>
+ <h2>Як вставити</h2>
+ <ol class="steps"><li>Галерея в новині: редактор → «🖼 Галерея» → «➕ У добірку» на кожному фото → «🖼 Вставити галерею».</li><li>Постійна галерея на сторінці: «✏ Редагування» → «+ Модуль» → Gallery → «Вміст».</li></ol>
+ <h2>Слайдер</h2>
+ <p>Тільки для банерів на всю ширину і стрічок логотипів партнерів. Стрілки й крапки з'являються, коли слайдів більше, ніж у кадрі.</p>
+ <div class="slider" tabindex="0" aria-label="Слайдер, гортайте"><div style="background:var(--brand-academic)">Слайд 1 · 30:11</div><div style="background:var(--brand-navy)">Слайд 2</div><div style="background:var(--brand-blue)">Слайд 3</div></div>
+ <ul><li>Мініатюри 4:3 (400×300), клік відкриває повний файл.</li><li>В одній галереї фото однієї події. Підписи короткі, без крапки.</li></ul>
+</article>
+
+<article class="page" id="p-forms" data-t="Форми" data-g="Компоненти" data-d="Поля, підказки, помилки, обов'язкові поля">
+ <span class="src src--new">Розширення</span>
+ <p class="lead">Форма просить лише те, що потрібно. Кожне поле має видиму назву, а помилка пояснює, як її виправити.</p>
+ <div class="demo"><div class="demo__bar"><b>Приклад: питання до приймальної комісії</b></div>
+ <div class="demo__view demo__view--plain"><form class="form" id="fDemo" novalidate>
+  <div class="field"><label for="f1">Ім'я та прізвище <span class="req">*</span></label><input class="inp" id="f1" required autocomplete="name"><span class="err">Вкажіть ім'я та прізвище.</span></div>
+  <div class="field"><label for="f2">Електронна пошта <span class="req">*</span></label><span class="hint">Сюди надішлемо відповідь.</span><input class="inp" id="f2" type="email" required autocomplete="email"><span class="err">Вкажіть адресу у форматі name@example.com.</span></div>
+  <div class="field"><label for="f3">Питання <span class="req">*</span></label><textarea class="inp" id="f3" rows="3" required></textarea><span class="err">Напишіть питання.</span></div>
+  <div><button class="btn-cta" type="submit">Надіслати питання</button></div>
+  <div id="fOk" class="ksu-alert ksu-alert--ok" role="status" hidden><span class="ksu-alert__i">✓</span><p><b>Перевірку пройдено.</b> Це приклад, нічого не надіслано.</p></div>
+ </form></div></div>
+ <ol class="rules"><li>Назва поля над полем, не всередині як підказка.</li><li>Обов'язкові поля позначені червоною зірочкою, пояснення зірочки над формою.</li><li>Помилка під полем червоним текстом і рамкою 2 px.</li><li>Поле введення 16 px, висота від 44 px.</li><li>Кнопка називає дію: «Надіслати питання», а не «ОК».</li><li>Згода на обробку персональних даних є посиланням на «Конфіденційність».</li></ol>
+</article>
+
+<article class="page" id="p-quotes" data-t="Цитата, виноска, контакт" data-g="Компоненти" data-d="blockquote, ksu-callout, контакт-блок, media-row">
+ <span class="src src--sg">Стайлгайд</span> <span class="src src--new">Розширення</span>
+ <h2 style="margin-top:.4em">Цитата</h2>
+ <blockquote>Sapere aude! Май мужність користуватися власним розумом.</blockquote>
+ <div class="codewrap"><pre><code>&lt;blockquote&gt;Текст цитати — стилізується темою автоматично.&lt;/blockquote&gt;</code></pre></div>
+ <h2>Виноска <span class="src src--new">Розширення</span></h2>
+ <div class="ksu-callout"><b>Коротко</b>Студентський квиток видає деканат факультету протягом першого тижня навчання.</div>
+ <div class="codewrap"><pre><code>&lt;div class="ksu-callout"&gt;&lt;b&gt;Коротко&lt;/b&gt;Текст виноски.&lt;/div&gt;</code></pre></div>
+ <h2>Контакт-блок</h2>
+ <div class="hb-contact"><p><b>Приймальна комісія</b></p><p>+38 (096) 31-02-636 · office@ksu.ks.ua</p><p><a href="#quotes">Усі контакти →</a></p></div>
+ <h2>Картинка + опис (media-row)</h2>
+ <p>Для переліків з логотипом і текстом поруч: фахові видання, партнери, сервіси. Адаптивний, не ламається на телефоні.</p>
+ <div class="codewrap"><pre><code>&lt;div class="media-list"&gt;
+  &lt;div class="media-row"&gt;
+    &lt;img class="media-row__img" src="/FileDownload.ashx?id={guid}&amp;width=96&amp;height=96" width="96" height="96" alt="" /&gt;
+    &lt;div class="media-row__body"&gt;
+      &lt;p&gt;&lt;a href="https://…" target="_blank" rel="noopener"&gt;Назва ресурсу&lt;/a&gt;&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre></div>
+</article>
+
+<!-- =================== КОНТЕНТ =================== -->
+<article class="page" id="p-images" data-t="Зображення і розміри" data-g="Контент" data-d="Формати, пропорції, мінімальні розміри">
+ <span class="src src--sg">Стайлгайд</span>
+ <p class="lead">Сайт сам робить зменшені копії і для екранів з масштабом віддає 2× копію. Тому оригінал має бути хоча б удвічі більшим за розмір показу.</p>
+ <div class="scroll"><table class="stack"><thead><tr><th>Що</th><th>Пропорція</th><th>Мінімум</th><th>Формат</th></tr></thead><tbody>
+  <tr><td>Обкладинка новини</td><td>16:9</td><td>1200×675</td><td>JPEG / WebP</td></tr>
+  <tr><td>OG-картинка (прев'ю в соцмережах)</td><td>1.91:1</td><td>1200×630</td><td>JPEG</td></tr>
+  <tr><td>Портрет особи</td><td>3:4</td><td>600×800</td><td>JPEG</td></tr>
+  <tr><td>Мініатюра, логотип у переліку</td><td>1:1</td><td>300×300</td><td>PNG / SVG</td></tr>
+  <tr><td>Мініатюра галереї</td><td>4:3</td><td>400×300 (оригінал від 1200)</td><td>JPEG</td></tr>
+  <tr><td>Логотип у стрічці сервісів</td><td>довільна</td><td>висота 80 px</td><td>PNG / SVG прозорий</td></tr>
+  <tr><td>Іконка</td><td>1:1</td><td>24–48 px</td><td>SVG однотонний</td></tr>
+ </tbody></table></div>
+ <ol class="rules"><li>Оригінал фото від 1200 px, краще 1600–2000 px, файл до 2–4 МБ.</li><li>Без BMP, TIFF і анімованих GIF.</li><li>Текст у картинку не вшиваємо. Виняток: афіші, але ключові факти дублюємо текстом.</li><li>Без стокових фото з водяними знаками і чужих картинок без прав.</li><li>Портрет: обличчя у верхній третині по центру, нейтральний фон.</li></ol>
+ <div class="codewrap"><pre><code>/FileDownload.ashx?id={guid}&amp;width=400&amp;height=300   ← зменшена копія
+/FileDownload.ashx?id={guid}                          ← повний файл для лайтбокса</code></pre></div>
+</article>
+
+<article class="page" id="p-alt" data-t="Альтернативний текст" data-g="Контент" data-d="Як писати alt до зображень">
+ <span class="src src--sg">Стайлгайд</span> <span class="src src--new">Розширення</span>
+ <p class="lead">Alt описує зміст картинки для тих, хто її не бачить. Сайт також показує alt як підказку при наведенні.</p>
+ <table class="stack"><thead><tr><th>Картинка</th><th>Добрий alt</th><th>Поганий alt</th></tr></thead><tbody>
+  <tr><td>Портрет ректора</td><td>Фото: Прізвище Ім'я По батькові</td><td>photo123.jpg</td></tr>
+  <tr><td>Головний корпус</td><td>Будівля головного корпусу ХДУ</td><td>картинка</td></tr>
+  <tr><td>Логотип-посилання на головну</td><td>Херсонський державний університет, головна</td><td>logo</td></tr>
+  <tr><td>Декоративний фон</td><td>(порожній alt="")</td><td>синій фон</td></tr>
+  <tr><td>Афіша з датою</td><td>Афіша: День відкритих дверей, 18 грудня, 11:00</td><td>афіша</td></tr>
+ </tbody></table>
+ <ul><li>До 125 знаків, без «зображення…» на початку.</li><li>Українською на українській версії, англійською на англійській.</li><li>Складні схеми і графіки мають текстовий опис поруч.</li></ul>
+</article>
+
+<article class="page" id="p-writing" data-t="Тексти для вебу" data-g="Контент" data-d="Тон, заголовки, дати, числа, телефони">
+ <span class="src src--sg">Стайлгайд</span> <span class="src src--new">Розширення</span>
+ <p class="lead">Тон сайту стриманий, академічний, без канцеляриту. Для розділу «Студенту» допустимо звертатися на «ти».</p>
+ <h2>Як писати</h2>
+ <ol class="rules"><li>Головне в першому реченні: що, коли, для кого.</li><li>Абзац до 4 речень, речення до 20 слів.</li><li>Переліки списками, кроки нумерованими списками.</li><li>Заголовки називають суть: «Як отримати довідку», а не «Інформація».</li></ol>
+ <h2>Формати</h2>
+ <table class="stack"><thead><tr><th>Що</th><th>Так</th><th>Не так</th></tr></thead><tbody>
+  <tr><td>Дата</td><td>18 грудня 2026</td><td>18.12.26, 18-12-2026</td></tr>
+  <tr><td>Час</td><td>11:00–13:00</td><td>11.00-13.00 год.</td></tr>
+  <tr><td>Телефон</td><td>+38 (096) 31-02-636</td><td>0963102636</td></tr>
+  <tr><td>Числа</td><td>1 200 студентів, 2,5 МБ</td><td>1200 студ., 2.5Mb</td></tr>
+  <tr><td>Документ</td><td>наказ № 123-Д від 01.09.2026</td><td>наказ №123д</td></tr>
+  <tr><td>Тире в проміжку</td><td>2025–2030</td><td>2025-2030</td></tr>
+ </tbody></table>
+ <h2>Текст з Word</h2>
+ <p>Чужі шрифти, кеглі й кольори з Word сайт зрізає автоматично: під час вставки, під час збереження і під час показу. Якщо текст уже в редакторі, натисніть «🪄 Чистка». Щоб вставити зовсім без форматування, натисніть <span class="kbd">Ctrl</span>+<span class="kbd">Shift</span>+<span class="kbd">V</span>.</p>
+</article>
+
+<article class="page" id="p-a11y" data-t="Доступність" data-g="Контент" data-d="Мінімальні вимоги WCAG 2.1 AA">
+ <span class="src src--sg">Стайлгайд</span> <span class="src src--new">Розширення</span>
+ <p class="lead">Сайт університету мають змогу читати всі: люди з порушеннями зору, з клавіатури, з телефона на повільному інтернеті.</p>
+ <ol class="rules">
+  <li>Контраст тексту 4.5:1, великих заголовків 3:1. Перевірка на сторінці <a href="#color-use">Кольорові пари</a>.</li>
+  <li>Інформацію не передаємо лише кольором, дублюємо словом або іконкою.</li>
+  <li>Заголовки йдуть по порядку без пропусків рівнів.</li>
+  <li>Усі дії доступні з клавіатури, фокус видно.</li>
+  <li>Зона натискання від 44×44 px.</li>
+  <li>Відео з субтитрами, складні схеми з текстовим описом.</li>
+  <li>Змістовні картинки мають alt, декоративні мають порожній alt.</li>
+  <li>Рух вимикається, якщо в системі ввімкнено «зменшити рух».</li>
+ </ol>
+</article>
+
+<article class="page" id="p-checklist" data-t="Чекліст перед публікацією" data-g="Контент" data-d="Перевірка сторінки за 2 хвилини">
+ <p class="lead">Позначте пункти перед публікацією сторінки чи новини. Позначки зберігаються лише у вашому браузері.</p>
+ <div class="bar"><i id="chkBar"></i></div><p id="chkTxt" style="margin:0 0 6px;font-weight:600"></p>
+ <ul class="chk" id="chk"></ul>
+ <button class="btn-outline-light" id="chkReset" type="button">Очистити позначки</button>
+</article>
+
+<article class="page" id="p-resources" data-t="Матеріали і контакти" data-g="Контент" data-d="Де завантажити логотипи, шрифти, шаблони">
+ <p class="lead">Усі офіційні файли зберігаються в папках брендбука. Завантажуйте їх тільки звідти.</p>
+ <table class="stack"><thead><tr><th>Матеріал</th><th>Де</th></tr></thead><tbody>
+  <tr><td>Брендбук (PDF)</td><td><a href="https://drive.google.com/file/d/1gLpz6Zo5cFE42qyWGE4CqHcWH1hMTXpY/view?usp=sharing" target="_blank" rel="noopener" class="ext">Брендбук ХДУ</a></td></tr>
+  <tr><td>Головний і малий логотипи, кольори, шрифти</td><td><a href="https://drive.google.com/drive/folders/1KqTrsP3-n5yZNU5Isk44TfqEqcyfcQRV?usp=sharing" target="_blank" rel="noopener" class="ext">Папка брендбука</a></td></tr>
+  <tr><td>Логотипи підрозділів</td><td><a href="https://drive.google.com/drive/folders/1LtjafrZrhrjb-0iP8wliuKZtLvsXLecO" target="_blank" rel="noopener" class="ext">Папка підрозділів</a></td></tr>
+  <tr><td>Шаблон презентації, фони для відеоконференцій, Кіт Василь</td><td><a href="https://kspu.edu/About/Identity" target="_blank" rel="noopener" class="ext">Фірмовий стиль університету</a></td></tr>
+  <tr><td>Чинний стайлгайд сайту і сніпети</td><td><a href="https://kspu.edu/styleguide" target="_blank" rel="noopener" class="ext">kspu.edu/styleguide</a></td></tr>
+ </tbody></table>
+ <h2>Куди звертатись</h2>
+ <div class="hb-contact"><p><b>Вебмайстер сайту</b></p><p>webmaster@ksu.ks.ua</p><p style="color:var(--on-surface-variant);font-size:14px">Питання щодо меню, футера, нових компонентів і логотипів підрозділів.</p></div>
+</article>
+
+<div class="related" id="related"></div>
+<nav class="pager" id="pager" aria-label="Сусідні сторінки"></nav>
+</main>
+</div>
+<p class="foot">Розширена редакція стайлгайду ХДУ. Основа: брендбук «Фірмовий стиль університету» і стайлгайд kspu.edu. Правила з позначкою «Розширення» рекомендовані і потребують затвердження.</p>
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Перегляд фото"><button class="close" id="lbClose">Закрити ✕</button><button class="lb-b prev" id="lbPrev" aria-label="Попереднє">‹</button><div class="pic" id="lbPic"></div><button class="lb-b next" id="lbNext" aria-label="Наступне">›</button></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
