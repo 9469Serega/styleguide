@@ -9,7 +9,10 @@ SHOTDIR=os.path.join(HERE,'..','img','shots')
 def shot(name,alt,cap):
     """Справжній знімок публічної сторінки kspu.edu; вставляється, лише якщо файл є."""
     if not os.path.exists(os.path.join(SHOTDIR,name)):return ''
-    return f'<figure class="shot"><img src="@@img/shots/{name}" alt="{alt}" loading="lazy"><figcaption>{cap} <span class="shot__src">Знімок kspu.edu, грудень 2026</span></figcaption></figure>'
+    from PIL import Image
+    w,h=Image.open(os.path.join(SHOTDIR,name)).size
+    ph=' shot--phone' if '-mobile-' in name else ''
+    return f'<figure class="shot{ph}"><img src="@@img/shots/{name}" alt="{alt}" width="{w}" height="{h}" loading="lazy"><figcaption>{cap} <span class="shot__src">Знімок kspu.edu, грудень 2026</span></figcaption></figure>'
 def pth(*a):return '<p class="flow__t"><b>Шлях у редакторі</b> '+B_SG+'</p>'+flow(*a)
 def sample(t,body):return h2('Приклад: '+t)+body
 def errs(rows):return h2('Типові помилки '+B_NEW)+table(['Не так','Так'],rows)

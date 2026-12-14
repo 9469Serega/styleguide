@@ -720,3 +720,4 @@ td.nw{white-space:nowrap}
 .shot img{display:block;max-width:100%;height:auto;border:1px solid var(--outline-variant);border-radius:var(--shape-md);box-shadow:var(--elevation-1)}
 .shot figcaption{font-size:.875rem;color:var(--on-surface-variant);margin-top:.45rem}
 .shot__src{display:inline-block;margin-left:.35rem;font-size:.75rem;padding:.05rem .45rem;border-radius:var(--shape-full);background:var(--surface-container)}
+.shot--phone img{max-width:min(100%,360px)}

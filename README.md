@@ -18,5 +18,6 @@
 - Повний текст дизайн-гайду для ШІ з доповненням: `build/best-practices/design-guide/`
 - Політики сайту, зокрема офіційні редакційна, конфіденційності, cookie і умови користування: `support/policies/`
 - Панель доступності і темна тема kspu.edu: `support/a11y/panel/`
+- Справжні знімки публічного kspu.edu (грудень 2026) на 31 сторінці: `img/shots/`
 - Відповідність 19 розділам kspu.edu/styleguide: `support/styleguide-coverage/`
 - Класи в прикладах коду звірено з CSS kspu.edu; запропоновані класи позначені і зібрані в `support/roadmap/`
