@@ -144,8 +144,8 @@ th{background:var(--surface-container-low);font-weight:600}
 .site-nav__burger[aria-expanded="true"] .site-nav__burger-lines span:nth-child(2){opacity:0}
 .site-nav__burger[aria-expanded="true"] .site-nav__burger-lines span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
 @media (prefers-reduced-motion:reduce){.site-nav__burger-lines span{transition:none}}
-/* у гайді 5 довгих назв розділів, тому кнопка «Меню» з’являється до 1140 px (на kspu.edu до 1024 px) */
-@media (min-width:1141px){
+/* у гайді 6 довгих назв розділів, тому кнопка «Меню» з’являється вже на ширині до 1260 px (на kspu.edu до 1024 px) */
+@media (min-width:1261px){
  .site-nav__item:hover .site-nav__dropdown,.site-nav__item:focus-within .site-nav__dropdown,.site-nav__item--open .site-nav__dropdown{display:block}
  .site-nav--inline .site-nav__dropdown{top:calc(100% + 14px);max-height:calc(100vh - 170px);overflow-y:auto;overscroll-behavior:contain}
  .site-nav--inline .site-nav__item--has-children:hover::after,.site-nav--inline .site-nav__item--has-children:focus-within::after,.site-nav--inline .site-nav__item--open::after{content:"";position:absolute;left:0;right:0;top:100%;height:15px}
@@ -153,7 +153,7 @@ th{background:var(--surface-container-low);font-weight:600}
  .site-nav--inline .site-nav__item--has-children>.site-nav__caret{display:inline-flex;min-width:24px;min-height:24px;justify-content:flex-start;padding:0 0 0 3.2px;margin-left:-.55rem;margin-right:-8.3px;position:relative;z-index:1;color:var(--primary)}
  .site-nav--inline .site-nav__item--has-children>.site-nav__caret::before{border-left-width:.22rem;border-right-width:.22rem;border-top-width:.26rem}
 }
-@media (max-width:1140px){
+@media (max-width:1260px){
  .site-nav__burger{display:inline-flex}
  .site-nav--inline{flex:0 0 auto;margin-left:auto}
  .site-nav__list{display:none;position:absolute;top:100%;left:0;right:0;z-index:250;flex-direction:column;flex-wrap:nowrap;justify-content:flex-start;background:var(--surface-container-lowest);border-top:1px solid var(--outline-variant);box-shadow:var(--elevation-2);padding:.35rem 1rem .8rem;max-height:calc(100vh - 80px);overflow-y:auto;overscroll-behavior:contain}
@@ -513,6 +513,7 @@ select,.inp{font:inherit;font-size:16px;padding:9px 12px;border:1px solid var(--
 }
 .lk .art.stack{flex-direction:column}
 .see{margin-top:24px;font-size:14px;color:var(--on-surface-variant)}
+.actions-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:1rem 0 1.25rem}
 .gloss{display:grid;grid-template-columns:minmax(160px,240px) 1fr;gap:10px 20px;margin:0}
 .gloss dt{font-weight:600}
 .gloss dd{margin:0;color:var(--on-surface-variant)}

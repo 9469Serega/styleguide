@@ -1,0 +1,152 @@
+/* Стартовий шаблон «Сайт у стилі ХДУ», 2026.
+   Базові стилі, службова панель, шапка, меню, хлібні крихти, футер і кнопка «Нагору» за зразком kspu.edu.
+   Не змінюйте значення в цьому файлі. Власні правила пишіть у css/site.css. */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:6.5rem;overflow-x:clip;overscroll-behavior-y:none}
+img{max-width:100%;height:auto}
+body{margin:0;font-family:var(--font);font-size:1rem;line-height:1.6;letter-spacing:.009em;color:var(--on-surface);background:var(--surface);-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:clip}
+em,i,cite,dfn,var,address{font-family:Inter,Roboto,system-ui,sans-serif;font-synthesis-style:none}
+a{color:var(--primary)}
+a:hover{color:var(--on-primary-container)}
+:focus-visible{outline:3px solid var(--primary);outline-offset:2px;border-radius:var(--shape-xs)}
+main:focus{outline:none}
+h1,h2,h3,h4{color:var(--on-surface);text-wrap:balance}
+h1{font-size:var(--fs-h1);font-weight:700;line-height:1.25;margin:.2em 0 .5em}
+h2{font-size:var(--fs-h2);font-weight:600;line-height:1.25;margin:1.8em 0 .6em}
+h3{font-size:var(--fs-h3);font-weight:500;line-height:1.3;margin:1.4em 0 .5em}
+h4{font-size:1rem;font-weight:600;line-height:1.3;margin:1.2em 0 .4em}
+@media (max-width:560px){h1{font-size:1.25rem}h2{font-size:1.15rem}h3{font-size:1.05rem}}
+p,li{max-width:72ch}
+main p,main li,main td{overflow-wrap:anywhere}
+code{font:.875em/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;background:var(--surface-container-high);padding:1px 5px;border-radius:var(--shape-xs);overflow-wrap:anywhere}
+/* блок коду = .sg-code з офіційного стайлгайду */
+pre code{background:none;padding:0;color:inherit;overflow-wrap:normal;font-size:inherit}
+/* таблиці: на kspu.edu таблиця в модулі прокручується (.module table) */
+table{border-collapse:collapse;width:100%;font-size:.9rem;background:var(--surface-container-lowest)}
+th,td{border:1px solid var(--outline-variant);padding:.5rem .65rem;text-align:left;vertical-align:top}
+th{background:var(--surface-container-low);font-weight:600}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ---------- посилання «Перейти до вмісту» (.skip-link) ---------- */
+.skip-link{position:absolute;left:1rem;top:-10rem;z-index:10000;padding:.75rem 1.25rem;border-radius:var(--shape-sm);background:var(--primary);color:#fff;font-weight:600;text-decoration:none;box-shadow:var(--elevation-2)}
+.skip-link:focus,.skip-link:focus-visible{top:1rem;color:#fff;outline:3px solid var(--cta);outline-offset:2px}
+
+/* ---------- службова панель (.utility-nav) ---------- */
+.utility-nav{position:relative;background:var(--on-primary-container);color:#CBD5E1;font-size:.8rem}
+.utility-nav__inner{padding:.35rem clamp(1rem,4vw,2.5rem);display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}
+.utility-nav a{color:#CBD5E1;text-decoration:none;padding:.15rem .3rem;border-radius:4px}
+.utility-nav a:hover{color:#fff;text-decoration:underline}
+.utility-nav__social{display:flex;gap:.45rem}
+.utility-nav__social a{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:8px;background:rgba(255,255,255,.12);color:#fff;transition:background var(--duration-short) var(--easing-standard)}
+.utility-nav__social a:hover{background:rgba(255,255,255,.28)}
+.utility-nav__spacer{flex:1}
+.utility-nav__search{position:relative;display:flex;gap:.3rem;align-items:center}
+.utility-nav__search input{border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;border-radius:var(--shape-full);padding:.2rem .8rem;font:inherit;width:150px}
+.utility-nav__search input::placeholder{color:#94A3B8}
+.utility-nav__search-ic{display:inline-flex;color:#CBD5E1;padding:.25rem}
+.utility-nav__cta{display:inline-flex;align-items:center;gap:.4rem;padding:.35rem .9rem;border-radius:999px;background:#DBEAFE;font-weight:700;white-space:nowrap;transition:background var(--duration-short) var(--easing-standard);color:#16325D!important;text-decoration:none!important}
+.utility-nav__cta:hover{background:#fff}
+/* як на kspu.edu: до 1024 px у кнопці дії лише іконка; до 720 px панель в один рядок; до 700 px ховаються соцмережі і кнопка дії */
+@media (max-width:1024px){.utility-nav__cta span{display:none}.utility-nav__cta{padding:.35rem .6rem}}
+@media (max-width:720px){
+ .utility-nav__inner{flex-wrap:nowrap;gap:.45rem;padding:.3rem .7rem}
+ .utility-nav__spacer,.utility-nav__link{display:none}
+ .utility-nav__search{flex:1 1 auto;min-width:90px;position:static}
+ .utility-nav__search input{width:100%;min-width:0;font-size:16px;padding:.3rem .9rem}
+}
+@media (max-width:700px){.utility-nav__social,.utility-nav__cta{display:none}.utility-nav__inner{gap:.6rem}}
+
+/* ---------- шапка (.site-header) і головне меню (.site-nav--inline) ---------- */
+.site-header{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;background:var(--surface-container-lowest);color:var(--on-surface);padding:.65rem clamp(1rem,4vw,2.5rem);box-shadow:var(--elevation-1);position:sticky;top:0;z-index:300;border-bottom:3px solid transparent;border-image:linear-gradient(90deg,var(--primary) 0 60%,var(--cta)) 1}
+.site-header__logo{display:flex;align-items:center;gap:.85rem;text-decoration:none}
+.site-header__logo img{height:60px;width:60px;flex:none;transition:transform var(--duration-medium) var(--easing-standard)}
+.site-header__logo:hover img{transform:scale(1.05)}
+.site-header__wordmark{display:flex;flex-direction:column;gap:.15rem;line-height:1.2}
+.site-header__wordmark strong{color:var(--primary);font-size:clamp(1.02rem,2.2vw,1.3rem);font-weight:700;letter-spacing:.01em}
+.site-header__logo:hover .site-header__wordmark strong{color:var(--on-primary-container)}
+.site-header__wordmark small{color:var(--on-surface-variant);font-size:.72rem;font-weight:500;letter-spacing:.04em;text-transform:uppercase}
+@media (max-width:640px){.site-header__wordmark small{display:none}.site-header__logo img{height:48px;width:48px}}
+.site-nav--inline{flex:1;min-width:0}
+.site-nav__bar{margin:0;padding:0}
+.site-nav__list{list-style:none;display:flex;flex-wrap:wrap;margin:0;padding:0;justify-content:flex-end;align-items:stretch}
+.site-nav__item{position:relative;display:flex;align-items:stretch}
+.site-nav__list a{position:relative;display:block;padding:.5rem 1rem;color:var(--on-surface-variant);font-size:.84rem;font-weight:500;text-decoration:none;white-space:normal;border-radius:0;transition:background var(--duration-short) var(--easing-standard),color var(--duration-short) var(--easing-standard)}
+.site-nav__list a:hover{background:color-mix(in srgb,var(--primary) var(--state-hover),transparent);color:var(--primary)}
+.site-nav__list>.site-nav__item>a{display:flex;align-items:center;color:var(--primary);font-weight:600;font-size:.9rem;padding:.7rem .55rem;white-space:nowrap;border-radius:var(--shape-sm) var(--shape-sm) 0 0}
+.site-nav__list a.site-nav__active::after{content:"";position:absolute;left:.9rem;right:.9rem;bottom:0;height:3px;border-radius:3px 3px 0 0;background:var(--primary)}
+.site-nav__dropdown{display:none;position:absolute;top:100%;left:0;z-index:200;width:18.75rem;list-style:none;margin:0;padding:.4rem 0;background:var(--surface);border-radius:0 0 var(--shape-md) var(--shape-md);box-shadow:var(--elevation-3);border-top:3px solid var(--primary)}
+.site-nav__item:nth-last-child(-n+2) .site-nav__dropdown{left:auto;right:0}
+.site-nav__dropdown a[aria-current=page]{color:var(--primary);font-weight:600}
+.site-nav__all a{color:var(--primary);font-weight:600;border-bottom:1px solid var(--outline-variant)}
+.site-nav__caret{display:none;background:none;border:0;color:var(--on-surface-variant);cursor:pointer;padding:.5rem .8rem;line-height:0;align-items:center;justify-content:center}
+.site-nav__caret::before{content:"";display:block;width:0;height:0;border-left:.3rem solid transparent;border-right:.3rem solid transparent;border-top:.34rem solid;transition:transform .15s}
+.site-nav__caret[aria-expanded="true"]::before{transform:rotate(180deg)}
+.site-nav__burger{display:none;align-items:center;gap:.5rem;background:none;border:0;cursor:pointer;padding:.7rem 0;color:var(--primary);font:inherit;font-weight:600}
+.site-nav__burger-lines{display:flex;flex-direction:column;gap:4px}
+.site-nav__burger-lines span{display:block;width:20px;height:2px;border-radius:2px;background:var(--primary);transition:transform .2s,opacity .15s}
+.site-nav__burger[aria-expanded="true"] .site-nav__burger-lines span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.site-nav__burger[aria-expanded="true"] .site-nav__burger-lines span:nth-child(2){opacity:0}
+.site-nav__burger[aria-expanded="true"] .site-nav__burger-lines span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+@media (prefers-reduced-motion:reduce){.site-nav__burger-lines span{transition:none}}
+/* меню в рядок від 1025 px, кнопка «Меню» до 1024 px, як на kspu.edu */
+@media (min-width:1025px){
+ .site-nav__item:hover .site-nav__dropdown,.site-nav__item:focus-within .site-nav__dropdown,.site-nav__item--open .site-nav__dropdown{display:block}
+ .site-nav--inline .site-nav__dropdown{top:calc(100% + 14px);max-height:calc(100vh - 170px);overflow-y:auto;overscroll-behavior:contain}
+ .site-nav--inline .site-nav__item--has-children:hover::after,.site-nav--inline .site-nav__item--has-children:focus-within::after,.site-nav--inline .site-nav__item--open::after{content:"";position:absolute;left:0;right:0;top:100%;height:15px}
+ .site-nav__item:hover,.site-nav__item:focus-within,.site-nav__item--open{z-index:205}
+ .site-nav--inline .site-nav__item--has-children>.site-nav__caret{display:inline-flex;min-width:24px;min-height:24px;justify-content:flex-start;padding:0 0 0 3.2px;margin-left:-.55rem;margin-right:-8.3px;position:relative;z-index:1;color:var(--primary)}
+ .site-nav--inline .site-nav__item--has-children>.site-nav__caret::before{border-left-width:.22rem;border-right-width:.22rem;border-top-width:.26rem}
+}
+@media (max-width:1024px){
+ .site-nav__burger{display:inline-flex}
+ .site-nav--inline{flex:0 0 auto;margin-left:auto}
+ .site-nav__list{display:none;position:absolute;top:100%;left:0;right:0;z-index:250;flex-direction:column;flex-wrap:nowrap;justify-content:flex-start;background:var(--surface-container-lowest);border-top:1px solid var(--outline-variant);box-shadow:var(--elevation-2);padding:.35rem 1rem .8rem;max-height:calc(100vh - 80px);overflow-y:auto;overscroll-behavior:contain}
+ .site-nav--open .site-nav__list{display:flex}
+ .site-nav__item{display:flex;flex-wrap:wrap;align-items:center}
+ .site-nav__item>a{flex:1 1 0%}
+ .site-nav__caret{display:flex;min-width:44px;min-height:44px}
+ .site-nav__dropdown{display:none;position:static;flex-basis:100%;width:auto;box-shadow:none;border-top:0;border-left:2px solid var(--outline-variant);border-radius:0;margin-left:.8rem;max-width:none;background:none}
+ .site-nav__item--open .site-nav__dropdown{display:block}
+}
+/* ---------- хлібні крихти (.breadcrumbs) ---------- */
+.breadcrumbs{font-size:.72rem;opacity:.85;margin:0 0 .4rem}
+.breadcrumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:.25rem;margin:0;padding:0;color:var(--on-surface-variant)}
+.breadcrumbs li{max-width:none}
+.breadcrumbs li+li::before{content:"›";margin-right:.25rem;color:var(--outline)}
+.breadcrumbs a{color:var(--on-surface-variant);text-decoration:none}
+.breadcrumbs a:hover{color:var(--primary);text-decoration:underline}
+.breadcrumbs li[aria-current]{color:var(--on-surface-variant);font-weight:500}
+@media (max-width:1024px){.breadcrumbs{display:none}}
+
+/* ---------- футер (.site-footer) ---------- */
+.site-footer{margin-top:2rem;background:var(--on-primary-container);color:#CBD5E1;font-size:.875rem}
+.site-footer a{color:#E2E8F0;text-decoration:none}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer__grid{max-width:var(--container);margin:0 auto;padding:2rem clamp(1rem,3vw,2rem) 1.25rem;display:grid;grid-template-columns:1.7fr 1fr 1fr 1.3fr 1.3fr;gap:1.5rem}
+.site-footer__col h2,.site-footer__col h3{margin:0 0 .7rem;font-size:.95rem;font-weight:600;line-height:1.3;color:#fff}
+.site-footer__col ul{list-style:none;margin:0;padding:0}
+.site-footer__col li+li{margin-top:.4rem}
+.site-footer__col p{margin:0 0 .5rem}
+.site-footer__logo{display:flex;align-items:center;gap:.8rem;color:#fff;font-size:1.05rem;font-weight:600;line-height:1.3;margin-bottom:.9rem}
+.site-footer__logo img{border-radius:50%;background:#fff;flex:0 0 auto}
+.site-footer__tagline{color:#E2E8F0;margin:0 0 1rem}
+.site-footer__label{color:#fff;font-weight:600;font-size:.8rem;margin:1rem 0 .25rem!important}
+.site-footer__policies{display:flex;gap:1.2rem;flex-wrap:wrap;justify-content:center;padding:.8rem 1rem 0;font-size:.82rem}
+.site-footer__policies a{color:inherit;opacity:.75;text-decoration:none}
+.site-footer__policies a:hover{opacity:1;text-decoration:underline}
+.site-footer__bottombar{border-top:1px solid rgba(255,255,255,.12);max-width:var(--container);margin:0 auto;padding:.9rem clamp(1rem,3vw,2rem);display:flex;align-items:center;gap:1.5rem 2rem;flex-wrap:wrap;font-size:.82rem}
+.site-footer__bottombar a{color:inherit}
+.site-footer__fact{display:inline-flex;align-items:center;gap:.45rem;white-space:nowrap}
+.site-footer__fact svg{flex:0 0 auto;opacity:.8}
+.site-footer__social{display:flex;gap:.8rem;flex-wrap:wrap}
+.site-footer__social a{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.08);transition:background var(--duration-short) var(--easing-standard)}
+.site-footer__social a:hover{background:rgba(255,255,255,.2)}
+.site-footer__bottombar .site-footer__social{margin-left:auto}
+@media (max-width:900px){.site-footer__bottombar{justify-content:center;text-align:center}.site-footer__bottombar .site-footer__social{margin-left:0}.site-footer__fact{white-space:normal}.site-footer__grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.site-footer__grid{grid-template-columns:1fr}}
+
+/* ---------- кнопка «Нагору» (.to-top) ---------- */
+.to-top{position:fixed;right:clamp(.8rem,2vw,1.6rem);bottom:clamp(.8rem,2vw,1.6rem);z-index:900;width:46px;height:46px;border:0;border-radius:50%;background:var(--primary);color:var(--on-primary);box-shadow:var(--elevation-2);cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity var(--duration-short) var(--easing-standard),transform var(--duration-short) var(--easing-standard),visibility var(--duration-short)}
+.to-top--visible{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--on-primary-container);box-shadow:var(--elevation-3)}
+

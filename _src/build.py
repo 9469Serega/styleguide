@@ -131,7 +131,7 @@ P['cards']['d']='Новина, особа, подія, статистика'
 del P['prefooter']
 # ---------- нові сторінки v3 ----------
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-import c_lib,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15
+import c_lib,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,starter
 for k,v in c_lib.NEW.items():
     if k in P: raise SystemExit('dup '+k)
     P[k]=v
@@ -168,9 +168,11 @@ TREE=[('start','Початок роботи','Доступ, розділ під�
   ('content-manage',['unpublish','history','not-found','roles']),
   ('urls',['redirects']),('search',['search-results','seo-keywords','sitemaps','robots','llms','lang-versions','analytics']),('social',['og-share'])]),
 ('design','Дизайн і бренд','Назва, логотипи і їх розміщення, кольори, шрифти, тема сайту',['name',('logo',['logo-small','logo-versions','logo-clearspace','logo-misuse']),('logo-placement',['pl-'+c[0] for c in CASES]),'logo-units','logo-cobrand',('colors',['color-use']),'type','graphics','theme']),
-('support','Підтримка','Доступність, чеклісти, запуск, питання, обмеження, зворотний зв\'язок',['resources',('troubleshooting',['ts-news-missing','ts-no-button','ts-format','ts-stale-form','ts-undo','ts-which-block']),('a11y',['a11y-check','a11y-common','a11y-panel']),'checklist','content-health',('site-rules',['pol-brand','pol-copyright','pol-privacy','pol-content','pol-social','pol-security','pol-embeds','pol-review','pol-vuln','pol-editorial','pol-terms','pol-cookies']),'launch','onboarding','faq','known-issues','roadmap','feedback','ai-use','sg-coverage'])]
+('support','Підтримка','Доступність, чеклісти, запуск, питання, обмеження, зворотний зв\'язок',['resources',('troubleshooting',['ts-news-missing','ts-no-button','ts-format','ts-stale-form','ts-undo','ts-which-block']),('a11y',['a11y-check','a11y-common','a11y-panel']),'checklist','content-health',('site-rules',['pol-brand','pol-copyright','pol-privacy','pol-content','pol-social','pol-security','pol-embeds','pol-review','pol-vuln','pol-editorial','pol-terms','pol-cookies']),'launch','onboarding','faq','known-issues','roadmap','feedback','ai-use','sg-coverage']),
+(c16.GROUP[0],c16.GROUP[1],c16.GROUP[2],c16.ITEMS)]
 GF={'whatsnew':'whats-new'}
 SL={'page-templates':'templates','site-rules':'policies','pol-brand':'brand','pol-copyright':'copyright','pol-privacy':'privacy','pol-content':'content','pol-social':'social-media','pol-security':'security','pol-embeds':'embeds','pol-review':'review','sg-coverage':'styleguide-coverage','logo-placement':'placement','logo-small':'small','logo-versions':'versions','logo-clearspace':'clear-space','logo-misuse':'misuse','color-use':'contrast','menu-mobile':'mobile','menu-add':'add-page','footer-edit':'edit','internal-links':'internal','card-news':'news','card-person':'person','card-event':'event','logo-units':'lockups','logo-cobrand':'partners','content-types':'page-types','content-manage':'content','ct-news':'news','ct-event':'event','ct-staff':'staff','ct-publications':'publications','ct-policy':'policies','ct-grants':'opportunities','ct-programs':'programs','best':'best-practices','a11y-check':'check','a11y-common':'common-issues','alt-examples':'examples','heading-examples':'examples','table-settings':'customize','video-a11y':'accessibility','image-meta':'metadata','focal':'focal-point','page-props':'properties','layout-board':'layout','page-rights':'permissions','news-form':'form','news-title':'title','news-photo':'photo','news-lang':'english','news-dates':'dates','news-order':'order','news-aggregator':'homepage','news-archive':'archive','news-feeds':'feeds','editor-images':'images','editor-files':'files','editor-translate':'translate','ct-registry':'documents','ct-leader':'leader','typical-errors':'common-mistakes','search-results':'results','seo-keywords':'seo','ts-news-missing':'news-missing','ts-no-button':'no-edit-button','ts-format':'formatting','ts-stale-form':'stale-form','ts-undo':'undo','ts-which-block':'which-module','pol-vuln':'vulnerabilities','news-subscribe':'subscribe','a11y-panel':'panel','pol-editorial':'editorial','pol-terms':'terms','pol-cookies':'cookies'}
+SL.update(c16.SL)
 def fold(s):return s[3:] if s.startswith('pl-') else s[4:] if s.startswith('mod-') else SL.get(s,s)
 NODES={};ORDER=[]
 NODES['home']=dict(path=[],parent=None,group=None,children=[])
@@ -213,9 +215,9 @@ hero=hero.replace('href="#logo-placement"','href="@@logo-placement"').replace('h
 def tiles(keys):return '<div class="tiles">'+''.join(f'<a class="tile" href="@@{k}"><b>{e(P[k]["t"])}</b><small>{e(P[k]["d"])}</small></a>' for k in keys)+'</div>'
 grp=''.join(f'<a class="tile" href="@@g-{g}"><b>{e(gt)}</b><small>{e(gd)}</small></a>' for g,gt,gd,_ in TREE)
 P['home']=dict(t='Стайлгайд ХДУ',d='Огляд',body=hero+
-'<h2 style="margin-top:0">Розділи гайда</h2><p>П\'ять розділів: початок роботи, створення контенту, керування сайтом, дизайн і бренд, підтримка.</p><div class="tiles">'+grp+'</div>'+
+'<h2 style="margin-top:0">Розділи гайда</h2><p>Шість розділів: початок роботи, створення контенту, керування сайтом, дизайн і бренд, підтримка і свій сайт у стилі ХДУ.</p><div class="tiles">'+grp+'</div>'+
 '<h2>Логотип і бренд</h2><p>Найчастіші питання: куди ставити логотип, яку версію обрати, як підписати підрозділ.</p>'+tiles(['logo-placement','logo-versions','logo-units','colors'])+'<h2>Макети сторінок</h2><p>Сторінка кафедри, новина і освітня програма, зібрані з компонентів гайда.</p>'+tiles(['page-templates','page-layout'])+
-'<h2>Створення контенту</h2>'+tiles(NODES['g-build']['children'])+
+'<h2>Свій сайт у стилі ХДУ</h2><p>Для студентів, які роблять сайт проєкту, конференції чи лабораторії: готовий шаблон з кольорами, шрифтами, шапкою і футером kspu.edu, публікація і передача університету.</p>'+tiles(['dev-start','dev-kit','dev-publish','dev-handover'])+'<h2>Створення контенту</h2>'+tiles(NODES['g-build']['children'])+
 '<h2>Компоненти сторінки</h2><p>Готові блоки з живими прикладами і кодом.</p>'+tiles(NODES['components']['children'][:12])+
 '<h2>Керування сайтом</h2>'+tiles(['header','menu','footer','unpublish','redirects','og-share'])+
 '<div class="help"><div><h2 style="margin-top:0">Потрібна допомога?</h2><p>Питання щодо меню, футера, нових компонентів і логотипів підрозділів надсилайте вебмайстру: webmaster@ksu.ks.ua.</p></div><a class="btn-cta" href="@@checklist">Чекліст перед публікацією</a></div>')
@@ -255,7 +257,7 @@ def crumbs(cur):
 def fixlinks(body,cur):
     def r(m):
         k=m[1]
-        if k.startswith('img/') or k.startswith('icons/'):return base(cur)+k
+        if k.startswith('img/') or k.startswith('icons/') or k.startswith('starter/'):return base(cur)+k
         return url(cur,k)
     body=re.sub(r'@@([\w\-/\.]+)',r,body)
     def h(m):
@@ -326,4 +328,4 @@ for i,k in enumerate(ORDER):
     path=os.path.join(OUT,*NODES[k]['path'],'index.html');os.makedirs(os.path.dirname(path),exist_ok=True)
     open(path,'w',encoding='utf-8').write(out)
 open(os.path.join(OUT,'search.js'),'w',encoding='utf-8').write('window.KSU_PAGES='+json.dumps(SEARCH,ensure_ascii=False)+';')
-print('pages',len(ORDER));print('depth3',sum(1 for k in ORDER if len(NODES[k]['path'])==3))
+print('starter',len(starter.build()));print('pages',len(ORDER));print('depth3',sum(1 for k in ORDER if len(NODES[k]['path'])==3))
