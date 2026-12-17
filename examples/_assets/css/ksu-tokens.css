@@ -1,0 +1,25 @@
+/* Стартовий шаблон «Сайт у стилі ХДУ», 2026.
+   Токени kspu.edu (:root з https://kspu.edu/css/site.css) і палітра брендбука ХДУ.
+   Не змінюйте значення в цьому файлі. Власні правила пишіть у css/site.css. */
+:root{color-scheme:light;
+/* токени kspu.edu (:root у site.css) */
+--brand:#1E3A8A;--primary:#1E3A8A;--on-primary:#FFFFFF;--primary-container:#DBEAFE;--on-primary-container:#0F2042;
+--secondary:#475569;--secondary-container:#E2E8F0;--on-secondary-container:#1E293B;
+--tertiary:#B45309;--tertiary-container:#FEF3C7;--on-tertiary-container:#451A03;
+--cta:#F59E0B;--on-cta:#1E293B;--cta-hover:#D97706;
+--error:#BA1A1A;--error-container:#FFDAD6;--on-error-container:#410002;
+--surface:#F8FAFC;--surface-container-lowest:#FFFFFF;--surface-container-low:#F1F5F9;--surface-container:#E9EEF4;--surface-container-high:#E2E8F0;
+--on-surface:#1E293B;--on-surface-variant:#475569;--outline:#64748B;--outline-variant:#CBD5E1;
+--inverse-surface:#1E293B;--inverse-on-surface:#F1F5F9;
+--shape-xs:4px;--shape-sm:8px;--shape-md:12px;--shape-lg:16px;--shape-xl:28px;--shape-full:999px;
+--elevation-1:0 1px 2px rgba(0,0,0,.30),0 1px 3px 1px rgba(0,0,0,.15);
+--elevation-2:0 1px 2px rgba(0,0,0,.30),0 2px 6px 2px rgba(0,0,0,.15);
+--elevation-3:0 1px 3px rgba(0,0,0,.30),0 4px 8px 3px rgba(0,0,0,.15);
+--state-hover:8%;--state-press:12%;
+--duration-short:150ms;--duration-medium:300ms;--easing-standard:cubic-bezier(.2,0,0,1);
+--font:Montserrat,Inter,Roboto,"Open Sans",system-ui,"Segoe UI",Arial,sans-serif;
+--fs-h1:clamp(1.55rem,1.15rem + 1vw,1.9rem);--fs-h2:clamp(1.3rem,1.05rem + .7vw,1.55rem);--fs-h3:clamp(1.1rem,1rem + .4vw,1.3rem);
+--container:min(1720px,100%);
+/* палітра брендбука (друк, CMYK -> HEX з офіційного файла палітри) */
+--brand-academic:#005395;--brand-navy:#16315C;--brand-blue:#0266B1;--brand-sky:#66B6E7;--brand-mist:#92BCE4;--brand-ice:#C7E0F4;--brand-black:#040700;--brand-gray:#8E8F91;--brand-silver:#CBCBCD;
+}

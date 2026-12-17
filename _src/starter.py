@@ -17,7 +17,7 @@ def _css():
         x=s.index(a);y=s.index(b,x);return s[x:y]
     base=cut('*{box-sizing:border-box}','/* ---------- сітка сторінки')
     base='\n'.join(l for l in base.splitlines() if '.qres' not in l and 'pre{' not in l and '.scroll{' not in l)
-    base=base.replace('(min-width:1261px)','(min-width:1025px)').replace('(max-width:1260px)','(max-width:1024px)')
+    base=base.replace('(min-width:1421px)','(min-width:1025px)').replace('(max-width:1420px)','(max-width:1024px)')
     base=re.sub(r'/\* у гайді [^*]*\*/','/* меню в рядок від 1025 px, кнопка «Меню» до 1024 px, як на kspu.edu */',base)
     crumbs=cut('/* ---------- хлібні крихти','/* ---------- головна гайда')
     foot=cut('/* ---------- футер (.site-footer)','/* ---------- кнопка «Нагору»')

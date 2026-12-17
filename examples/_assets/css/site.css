@@ -1,0 +1,16 @@
+/* Стартовий шаблон «Сайт у стилі ХДУ»: ваші власні стилі.
+   Тут лежить сітка сторінок шаблону. Додавайте сюди свої правила,
+   але беріть кольори, радіуси і тіні тільки з токенів (var(--primary) тощо). */
+.site-main{max-width:1200px;margin:1.25rem auto 0;padding:0 clamp(1rem,3vw,2rem)}
+/* основний блок як .module на kspu.edu: біла картка з верхньою смугою 70/30 */
+.module{background:linear-gradient(90deg,var(--primary) 0 70%,var(--cta) 70% 100%) top/100% 4px no-repeat,var(--surface-container-lowest);border:1px solid var(--outline-variant);border-radius:var(--shape-md);padding:clamp(1rem,3vw,2rem);margin:0 0 1.25rem}
+.module > :first-child{margin-top:0}
+.lead{font-size:1.02rem;line-height:1.55;color:var(--on-surface-variant);max-width:62ch}
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:1rem 0 0}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:1.25rem}
+.contact-list{list-style:none;margin:0;padding:0}
+.contact-list li{padding:.5rem 0;border-bottom:1px solid var(--outline-variant)}
+/* на телефоні лишаємо кнопку «Сайт ХДУ» у службовій панелі */
+@media (max-width:1024px){.utility-nav__cta span{display:inline}}
+@media (max-width:700px){.utility-nav__cta{display:inline-flex}.utility-nav__spacer{display:block}}
+.contact-list b{display:block;font-size:.8rem;font-weight:600;color:var(--on-surface-variant)}

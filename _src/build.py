@@ -131,7 +131,7 @@ P['cards']['d']='Новина, особа, подія, статистика'
 del P['prefooter']
 # ---------- нові сторінки v3 ----------
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-import c_lib,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,starter
+import c_lib,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,mk_sites,starter
 for k,v in c_lib.NEW.items():
     if k in P: raise SystemExit('dup '+k)
     P[k]=v
@@ -159,20 +159,21 @@ TREE=[('start','Початок роботи','Доступ, розділ під�
   ('modules',[m[0] for m in c7.MODS]),
   ('editor',['text-styles','action-links','icons-text','lang-text','word-paste','normalize','editor-images','editor-files','editor-translate','snippets']),
   ('links',['internal-links','external','anchors','ext-docs']),
-  ('components',['buttons',('cards',['card-news','card-person','card-event']),'stats','teaser','lists','spacer','banners','docs',('tables',['table-settings']),'accordion','alerts','gallery','media-row','ksu-tiles','quotes',('forms',['google-form']),'handbook','share']),
+  ('components',['buttons',('cards',['card-news','card-person','card-event']),'stats','teaser','lists','spacer','banners','docs',('tables',['table-settings']),'accordion','alerts','gallery','media-row','ksu-tiles','quotes',('forms',['google-form']),'handbook','share']+c17.COMP),
   ('media',[('images',['focal','image-meta','photo-sizes']),('alt',['alt-examples']),('video',['video-a11y']),('embeds',['transcripts']),'accessible-pdf','file-storage','file-names']),
   ('content-types',[('ct-news',['news-form','news-title','news-photo','news-lang','news-dates','news-order','news-aggregator','news-archive','news-feeds','news-subscribe']),'ct-event','ct-staff','ct-publications','ct-policy','ct-registry','ct-leader','ct-grants','ct-programs']),
-  ('best',['writing','typical-errors',('headings',['heading-examples']),'contacts-info','ai-ready','ai-templates','design-guide'])]),
+  ('best',['writing','typical-errors',('headings',['heading-examples']),'contacts-info','ai-ready','ai-templates','design-guide']+c19.ITEMS)]),
 ('manage','Керування сайтом','Шапка, меню, футер, вміст, адреси, пошук, соцмережі',[
   ('sitewide',[('header',['utility']),('menu',['menu-mobile','menu-add']),'sidebar','breadcrumbs',('footer',['footer-edit','services-strip','global-message'])]),
   ('content-manage',['unpublish','history','not-found','roles']),
   ('urls',['redirects']),('search',['search-results','seo-keywords','sitemaps','robots','llms','lang-versions','analytics']),('social',['og-share'])]),
-('design','Дизайн і бренд','Назва, логотипи і їх розміщення, кольори, шрифти, тема сайту',['name',('logo',['logo-small','logo-versions','logo-clearspace','logo-misuse']),('logo-placement',['pl-'+c[0] for c in CASES]),'logo-units','logo-cobrand',('colors',['color-use']),'type','graphics','theme']),
+('design','Дизайн і бренд','Назва, логотипи і їх розміщення, кольори, шрифти, тема сайту',['name',('logo',['logo-small','logo-versions','logo-clearspace','logo-misuse']),('logo-placement',['pl-'+c[0] for c in CASES]),'logo-units','logo-cobrand',('colors',['color-use']),'type','graphics','theme',c18.ITEMS,c20.ITEMS,c22.ITEMS]),
 ('support','Підтримка','Доступність, чеклісти, запуск, питання, обмеження, зворотний зв\'язок',['resources',('troubleshooting',['ts-news-missing','ts-no-button','ts-format','ts-stale-form','ts-undo','ts-which-block']),('a11y',['a11y-check','a11y-common','a11y-panel']),'checklist','content-health',('site-rules',['pol-brand','pol-copyright','pol-privacy','pol-content','pol-social','pol-security','pol-embeds','pol-review','pol-vuln','pol-editorial','pol-terms','pol-cookies']),'launch','onboarding','faq','known-issues','roadmap','feedback','ai-use','sg-coverage']),
+(c21.GROUP[0],c21.GROUP[1],c21.GROUP[2],c21.ITEMS),
 (c16.GROUP[0],c16.GROUP[1],c16.GROUP[2],c16.ITEMS)]
 GF={'whatsnew':'whats-new'}
 SL={'page-templates':'templates','site-rules':'policies','pol-brand':'brand','pol-copyright':'copyright','pol-privacy':'privacy','pol-content':'content','pol-social':'social-media','pol-security':'security','pol-embeds':'embeds','pol-review':'review','sg-coverage':'styleguide-coverage','logo-placement':'placement','logo-small':'small','logo-versions':'versions','logo-clearspace':'clear-space','logo-misuse':'misuse','color-use':'contrast','menu-mobile':'mobile','menu-add':'add-page','footer-edit':'edit','internal-links':'internal','card-news':'news','card-person':'person','card-event':'event','logo-units':'lockups','logo-cobrand':'partners','content-types':'page-types','content-manage':'content','ct-news':'news','ct-event':'event','ct-staff':'staff','ct-publications':'publications','ct-policy':'policies','ct-grants':'opportunities','ct-programs':'programs','best':'best-practices','a11y-check':'check','a11y-common':'common-issues','alt-examples':'examples','heading-examples':'examples','table-settings':'customize','video-a11y':'accessibility','image-meta':'metadata','focal':'focal-point','page-props':'properties','layout-board':'layout','page-rights':'permissions','news-form':'form','news-title':'title','news-photo':'photo','news-lang':'english','news-dates':'dates','news-order':'order','news-aggregator':'homepage','news-archive':'archive','news-feeds':'feeds','editor-images':'images','editor-files':'files','editor-translate':'translate','ct-registry':'documents','ct-leader':'leader','typical-errors':'common-mistakes','search-results':'results','seo-keywords':'seo','ts-news-missing':'news-missing','ts-no-button':'no-edit-button','ts-format':'formatting','ts-stale-form':'stale-form','ts-undo':'undo','ts-which-block':'which-module','pol-vuln':'vulnerabilities','news-subscribe':'subscribe','a11y-panel':'panel','pol-editorial':'editorial','pol-terms':'terms','pol-cookies':'cookies'}
-SL.update(c16.SL)
+SL.update(c16.SL);SL.update(c17.SL);SL.update(c18.SL);SL.update(c19.SL);SL.update(c21.SL);SL.update(c20.SL);SL.update(c22.SL)
 def fold(s):return s[3:] if s.startswith('pl-') else s[4:] if s.startswith('mod-') else SL.get(s,s)
 NODES={};ORDER=[]
 NODES['home']=dict(path=[],parent=None,group=None,children=[])
@@ -215,7 +216,7 @@ hero=hero.replace('href="#logo-placement"','href="@@logo-placement"').replace('h
 def tiles(keys):return '<div class="tiles">'+''.join(f'<a class="tile" href="@@{k}"><b>{e(P[k]["t"])}</b><small>{e(P[k]["d"])}</small></a>' for k in keys)+'</div>'
 grp=''.join(f'<a class="tile" href="@@g-{g}"><b>{e(gt)}</b><small>{e(gd)}</small></a>' for g,gt,gd,_ in TREE)
 P['home']=dict(t='Стайлгайд ХДУ',d='Огляд',body=hero+
-'<h2 style="margin-top:0">Розділи гайда</h2><p>Шість розділів: початок роботи, створення контенту, керування сайтом, дизайн і бренд, підтримка і свій сайт у стилі ХДУ.</p><div class="tiles">'+grp+'</div>'+
+'<h2 style="margin-top:0">Розділи гайда</h2><p>Сім розділів: початок роботи, створення контенту, керування сайтом, дизайн і бренд, підтримка, макети сайтів підрозділів і свій сайт у стилі ХДУ.</p><div class="tiles">'+grp+'</div>'+
 '<h2>Логотип і бренд</h2><p>Найчастіші питання: куди ставити логотип, яку версію обрати, як підписати підрозділ.</p>'+tiles(['logo-placement','logo-versions','logo-units','colors'])+'<h2>Макети сторінок</h2><p>Сторінка кафедри, новина і освітня програма, зібрані з компонентів гайда.</p>'+tiles(['page-templates','page-layout'])+
 '<h2>Свій сайт у стилі ХДУ</h2><p>Для студентів, які роблять сайт проєкту, конференції чи лабораторії: готовий шаблон з кольорами, шрифтами, шапкою і футером kspu.edu, публікація і передача університету.</p>'+tiles(['dev-start','dev-kit','dev-publish','dev-handover'])+'<h2>Створення контенту</h2>'+tiles(NODES['g-build']['children'])+
 '<h2>Компоненти сторінки</h2><p>Готові блоки з живими прикладами і кодом.</p>'+tiles(NODES['components']['children'][:12])+
@@ -257,7 +258,7 @@ def crumbs(cur):
 def fixlinks(body,cur):
     def r(m):
         k=m[1]
-        if k.startswith('img/') or k.startswith('icons/') or k.startswith('starter/'):return base(cur)+k
+        if k.startswith(('img/','icons/','starter/','examples/','tools/')):return base(cur)+k
         return url(cur,k)
     body=re.sub(r'@@([\w\-/\.]+)',r,body)
     def h(m):
@@ -303,10 +304,10 @@ TPL=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'tpl.html'),enc
 import hashlib as _hl,glob as _gl
 _here=os.path.dirname(os.path.abspath(__file__))
 _h=_hl.sha1()
-for _f in sorted([os.path.join(OUT,x) for x in ('style.css','kspu-official.css','app.js')]+_gl.glob(os.path.join(_here,'*.py'))+[os.path.join(_here,'pages.html'),os.path.join(_here,'tpl.html')]):
+for _f in sorted([os.path.join(OUT,x) for x in ('style.css','kspu-official.css','app.js','ksu-ext.css','ksu-ext.js','tools/ksu-tools.js')]+_gl.glob(os.path.join(_here,'*.py'))+[os.path.join(_here,'pages.html'),os.path.join(_here,'tpl.html')]):
     _h.update(open(_f,'rb').read())
 VER=_h.hexdigest()[:8]
-for _a in ('style.css','kspu-official.css','search.js','app.js'):
+for _a in ('style.css','kspu-official.css','search.js','app.js','ksu-ext.css','ksu-ext.js'):
     TPL=TPL.replace('{{BASE}}'+_a+'"','{{BASE}}'+_a+'?v='+VER+'"')
 for i,k in enumerate(ORDER):
     p=P[k];b=base(k)
@@ -328,4 +329,4 @@ for i,k in enumerate(ORDER):
     path=os.path.join(OUT,*NODES[k]['path'],'index.html');os.makedirs(os.path.dirname(path),exist_ok=True)
     open(path,'w',encoding='utf-8').write(out)
 open(os.path.join(OUT,'search.js'),'w',encoding='utf-8').write('window.KSU_PAGES='+json.dumps(SEARCH,ensure_ascii=False)+';')
-print('starter',len(starter.build()));print('pages',len(ORDER));print('depth3',sum(1 for k in ORDER if len(NODES[k]['path'])==3))
+print('starter',len(starter.build()));print('mockups',mk_sites.build());print('pages',len(ORDER));print('depth3',sum(1 for k in ORDER if len(NODES[k]['path'])==3))

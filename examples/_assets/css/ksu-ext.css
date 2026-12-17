@@ -1,0 +1,183 @@
+/* Стайлгайд ХДУ, розширення 2026-12: нові компоненти, яких немає в kspu.edu/css/site.css.
+   Усі кольори, радіуси, тіні і тривалості беруться тільки з токенів kspu.edu (var(--primary) тощо).
+   Класи мають префікс ksu- і позначені в гайді як «Розширення» (пропозиція для kspu.edu). */
+
+/* ---------- темна тема для прикладів: токени html.admin-dark з kspu.edu ---------- */
+.ksu-dark{color-scheme:dark;--surface:#0F172A;--on-surface:#E2E8F0;--on-surface-variant:#CBD5E1;--primary:#93B4F5;--on-primary:#0F2042;--primary-container:#274073;--on-primary-container:#DBEAFE;--outline-variant:#33415C;--outline:#94A3B8;--surface-container-lowest:#1E293B;--surface-container-low:#16213A;--surface-container:#1E293B;--surface-container-high:#274073;--secondary-container:#33415C;--on-secondary-container:#E2E8F0;--tertiary-container:#451A03;--on-tertiary-container:#FEF3C7;--error-container:#410002;--on-error-container:#FFDAD6;--error:#FFDAD6;background:var(--surface);color:var(--on-surface)}
+.ksu-dark a{color:var(--primary)}
+
+/* ---------- спільне ---------- */
+.ksu-x-label{display:inline-flex;align-items:center;gap:.35rem;font-size:.75rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--on-surface-variant)}
+.ksu-focus:focus-visible,.ksu-tabs [role=tab]:focus-visible,.ksu-chip:focus-visible,.ksu-regform :is(input,select,textarea,button):focus-visible,.ksu-stepper a:focus-visible{outline:3px solid var(--cta);outline-offset:2px}
+
+/* ---------- 1. Вкладки ---------- */
+.ksu-tabs{margin:0 0 1.25rem}
+.ksu-tabs [role=tablist]{display:flex;flex-wrap:wrap;gap:.25rem;border-bottom:2px solid var(--outline-variant)}
+.ksu-tabs [role=tab]{min-height:44px;appearance:none;border:0;background:none;font:inherit;font-weight:600;font-size:.95rem;color:var(--on-surface-variant);padding:.75rem 1rem;border-bottom:3px solid transparent;margin-bottom:-2px;cursor:pointer;white-space:nowrap;border-radius:var(--shape-sm) var(--shape-sm) 0 0;transition:background var(--duration-short) var(--easing-standard),color var(--duration-short)}
+.ksu-tabs [role=tab]:hover,.ksu-tabs [role=tab].is-hover{background:color-mix(in srgb,var(--primary) var(--state-hover),transparent);color:var(--primary)}
+.ksu-tabs [role=tab][aria-selected="true"]{color:var(--primary);border-bottom-color:var(--cta)}
+.ksu-tabs [role=tab][disabled],.ksu-tabs [role=tab][aria-disabled="true"]{color:var(--outline);cursor:not-allowed;background:none}
+.ksu-tabs [role=tabpanel]{padding:1.1rem 0 0}
+.ksu-tabs [role=tabpanel][hidden]{display:none}
+.ksu-tabs__count{display:inline-block;min-width:1.4em;margin-left:.35rem;padding:0 .35rem;border-radius:var(--shape-full);background:var(--surface-container-high);color:var(--on-surface);font-size:.72rem;line-height:1.5}
+@container (max-width:600px){.ksu-tabs [role=tab]{min-height:44px;padding:.65rem .75rem;font-size:.9rem}}
+
+/* ---------- 2. Фільтри-чипи ---------- */
+.ksu-chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1rem;padding:0;list-style:none}
+.ksu-chip{display:inline-flex;align-items:center;gap:.35rem;min-height:36px;padding:.3rem .9rem;border:1px solid var(--outline-variant);border-radius:var(--shape-full);background:var(--surface-container-lowest);color:var(--on-surface);font:inherit;font-size:.85rem;font-weight:500;cursor:pointer;transition:background var(--duration-short),border-color var(--duration-short)}
+.ksu-chip:hover,.ksu-chip.is-hover{background:color-mix(in srgb,var(--primary) var(--state-hover),var(--surface-container-lowest));border-color:var(--primary)}
+.ksu-chip[aria-pressed="true"]{background:var(--primary-container);border-color:var(--primary);color:var(--on-primary-container);font-weight:600}
+.ksu-chip[aria-pressed="true"]::before{content:"";width:.55rem;height:.3rem;border:solid currentColor;border-width:0 0 2px 2px;transform:rotate(-45deg) translateY(-1px)}
+.ksu-chip[disabled]{opacity:.5;cursor:not-allowed}
+.ksu-chips__result{font-size:.85rem;color:var(--on-surface-variant);margin:0 0 .75rem}
+.ksu-filter-item[hidden]{display:none}
+
+/* ---------- 3. Програма події ---------- */
+.ksu-program{border:1px solid var(--outline-variant);border-radius:var(--shape-md);overflow:hidden;background:var(--surface-container-lowest)}
+.ksu-program__day{margin:0;padding:.7rem 1rem;background:var(--primary);color:var(--on-primary);font-size:1rem}
+.ksu-program__list{list-style:none;margin:0;padding:0}
+.ksu-program__item{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;padding:.85rem 1rem;border-top:1px solid var(--outline-variant)}
+.ksu-program__item:first-child{border-top:0}
+.ksu-program__time{font-weight:700;color:var(--primary);font-variant-numeric:tabular-nums}
+.ksu-program__title{margin:0;font-weight:600}
+.ksu-program__meta{margin:.2rem 0 0;font-size:.85rem;color:var(--on-surface-variant)}
+.ksu-program__item--break{background:var(--surface-container-low)}
+.ksu-program__item--break .ksu-program__title{font-weight:500;color:var(--on-surface-variant)}
+.ksu-program__item--now{box-shadow:inset 4px 0 0 var(--cta);background:var(--tertiary-container)}
+.ksu-program__tag{display:inline-block;margin-left:.4rem;padding:0 .45rem;border-radius:var(--shape-xs);background:var(--secondary-container);color:var(--on-secondary-container);font-size:.72rem;font-weight:600;vertical-align:middle}
+@container (max-width:600px){.ksu-program__item{grid-template-columns:1fr;gap:.2rem}}
+
+/* ---------- 4. Розклад ---------- */
+.ksu-schedule{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--outline-variant);border-radius:var(--shape-md);overflow:hidden;background:var(--surface-container-lowest);font-size:.9rem}
+.ksu-schedule caption{text-align:left;font-weight:700;padding:0 0 .5rem;color:var(--on-surface)}
+.ksu-schedule th,.ksu-schedule td{padding:.6rem .75rem;border-bottom:1px solid var(--outline-variant);text-align:left;vertical-align:top}
+.ksu-schedule thead th{background:var(--surface-container-low);font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;color:var(--on-surface-variant)}
+.ksu-schedule tbody th{font-weight:700;color:var(--primary);white-space:nowrap;font-variant-numeric:tabular-nums}
+.ksu-schedule tr:last-child>*{border-bottom:0}
+.ksu-schedule .is-today{background:var(--primary-container);color:var(--on-primary-container)}
+.ksu-schedule .is-cancel{text-decoration:line-through;color:var(--on-surface-variant)}
+.ksu-schedule small{display:block;color:var(--on-surface-variant)}
+@container (max-width:700px){
+ .ksu-schedule thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ .ksu-schedule,.ksu-schedule tbody,.ksu-schedule tr,.ksu-schedule th,.ksu-schedule td{display:block}
+ .ksu-schedule tr{border-bottom:1px solid var(--outline-variant);padding:.4rem 0}
+ .ksu-schedule td,.ksu-schedule tbody th{border:0;padding:.2rem .75rem}
+ .ksu-schedule td::before{content:attr(data-label) ": ";font-weight:600;color:var(--on-surface-variant)}
+}
+
+/* ---------- 5. Спікери ---------- */
+.ksu-speakers{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,14rem),1fr));gap:1rem;list-style:none;margin:0;padding:0}
+.ksu-speaker{display:flex;flex-direction:column;gap:.25rem;padding:1rem;border:1px solid var(--outline-variant);border-radius:var(--shape-md);background:var(--surface-container-lowest);text-align:center}
+.ksu-speaker__photo{width:96px;height:96px;margin:0 auto .5rem;border-radius:50%;object-fit:cover;background:var(--surface-container-high)}
+.ksu-speaker__name{margin:0;font-size:1rem;font-weight:700;color:var(--on-surface)}
+.ksu-speaker__role{margin:0;font-size:.85rem;color:var(--on-surface-variant)}
+.ksu-speaker__topic{margin:.4rem 0 0;font-size:.85rem;font-style:italic;color:var(--on-surface)}
+
+/* ---------- 6. Відлік і дедлайн ---------- */
+.ksu-countdown{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem;padding:1rem 1.25rem;border-radius:var(--shape-md);background:var(--primary);color:var(--on-primary)}
+.ksu-countdown__title{margin:0;font-size:1rem;font-weight:600;flex:1 1 14rem}
+.ksu-countdown__title small{display:block;font-weight:500;opacity:.85;font-size:.82rem}
+.ksu-countdown__units{display:flex;gap:.5rem;margin:0;padding:0;list-style:none}
+.ksu-countdown__units li{min-width:4rem;padding:.4rem .5rem;border-radius:var(--shape-sm);background:color-mix(in srgb,var(--on-primary) 12%,transparent);text-align:center}
+.ksu-countdown__units b{display:block;font-size:1.5rem;line-height:1.1;font-variant-numeric:tabular-nums}
+.ksu-countdown__units span{font-size:.72rem;text-transform:uppercase;letter-spacing:.04em}
+.ksu-countdown .btn-cta{white-space:nowrap}
+.ksu-countdown--soon{background:var(--tertiary-container);color:var(--on-tertiary-container)}
+.ksu-countdown--soon .ksu-countdown__units li{background:color-mix(in srgb,var(--tertiary) 14%,transparent)}
+.ksu-countdown--closed{background:var(--surface-container-high);color:var(--on-surface)}
+
+/* ---------- 7. Відгуки ---------- */
+.ksu-testimonials{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,18rem),1fr));gap:1rem}
+.ksu-testimonial{margin:0;display:flex;flex-direction:column;gap:.75rem;padding:1.1rem 1.2rem;border-radius:var(--shape-md);background:var(--surface-container-lowest);border:1px solid var(--outline-variant);border-top:4px solid var(--cta)}
+.ksu-testimonial blockquote{margin:0;font-size:.95rem;line-height:1.55;color:var(--on-surface)}
+.ksu-testimonial blockquote p{margin:0}
+.ksu-testimonial figcaption{display:flex;align-items:center;gap:.65rem;margin-top:auto;font-size:.85rem;color:var(--on-surface-variant)}
+.ksu-testimonial figcaption img{width:44px;height:44px;border-radius:50%;object-fit:cover;background:var(--surface-container-high)}
+.ksu-testimonial figcaption b{display:block;color:var(--on-surface)}
+
+/* ---------- 8. Як дістатися ---------- */
+.ksu-campus{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:1rem;align-items:start}
+.ksu-campus__map{position:relative;aspect-ratio:4/3;border-radius:var(--shape-md);background:var(--surface-container-low);border:1px solid var(--outline-variant);overflow:hidden}
+.ksu-campus__map svg{width:100%;height:100%;display:block}
+.ksu-campus__list{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.ksu-campus__item{display:grid;grid-template-columns:2rem 1fr;gap:.6rem;padding:.7rem .8rem;border:1px solid var(--outline-variant);border-radius:var(--shape-sm);background:var(--surface-container-lowest)}
+.ksu-campus__pin{display:grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:var(--primary);color:var(--on-primary);font-weight:700;font-size:.85rem}
+.ksu-campus__item b{display:block}
+.ksu-campus__item small{color:var(--on-surface-variant)}
+@container (max-width:760px){.ksu-campus{grid-template-columns:1fr}}
+
+/* ---------- 9. Форма реєстрації ---------- */
+.ksu-regform{display:grid;gap:1rem;max-width:40rem}
+.ksu-regform__row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:1rem}
+.ksu-field{display:flex;flex-direction:column;gap:.3rem}
+.ksu-field label,.ksu-field legend{font-size:.85rem;font-weight:600;color:var(--on-surface)}
+.ksu-field .req{color:var(--error)}
+.ksu-field input,.ksu-field select,.ksu-field textarea{font:inherit;font-size:.95rem;min-height:44px;padding:.55rem .75rem;border:1px solid var(--outline);border-radius:var(--shape-sm);background:var(--surface-container-lowest);color:var(--on-surface)}
+.ksu-field textarea{min-height:6rem;resize:vertical}
+.ksu-field input:hover,.ksu-field select:hover,.ksu-field textarea:hover{border-color:var(--on-surface)}
+.ksu-field input:focus,.ksu-field select:focus,.ksu-field textarea:focus{border-color:var(--primary);box-shadow:0 0 0 1px var(--primary)}
+.ksu-field__hint{font-size:.78rem;color:var(--on-surface-variant)}
+.ksu-field__err{display:none;font-size:.8rem;font-weight:600;color:var(--error)}
+.ksu-field.is-invalid input,.ksu-field.is-invalid select,.ksu-field.is-invalid textarea{border-color:var(--error);box-shadow:0 0 0 1px var(--error);background:var(--error-container);color:var(--on-error-container)}
+.ksu-field.is-invalid .ksu-field__err{display:block}
+.ksu-field.is-valid input{border-color:var(--primary)}
+.ksu-field input:disabled,.ksu-field select:disabled{background:var(--surface-container-high);color:var(--on-surface-variant);border-color:var(--outline-variant);cursor:not-allowed}
+.ksu-field--check{flex-direction:row;align-items:flex-start;gap:.55rem}
+.ksu-field--check input{min-height:auto;width:1.15rem;height:1.15rem;margin:.15rem 0 0;accent-color:var(--primary)}
+.ksu-field--check label{font-weight:500}
+.ksu-regform fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.25rem}
+.ksu-regform fieldset legend{width:100%;margin-bottom:.35rem}
+.ksu-regform__summary{padding:.75rem 1rem;border-radius:var(--shape-sm);background:var(--error-container);color:var(--on-error-container);font-size:.9rem}
+.ksu-regform__summary[hidden],.ksu-regform__ok[hidden]{display:none}
+.ksu-regform__ok{padding:1rem 1.1rem;border-radius:var(--shape-sm);background:var(--primary-container);color:var(--on-primary-container)}
+.ksu-regform button[type=submit][disabled]{opacity:.6;cursor:progress}
+
+/* ---------- 10. Порожні стани ---------- */
+.ksu-empty{display:flex;flex-direction:column;align-items:center;gap:.5rem;padding:2rem 1.25rem;border:1px dashed var(--outline-variant);border-radius:var(--shape-md);background:var(--surface-container-lowest);text-align:center}
+.ksu-empty__ico{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--primary-container);color:var(--on-primary-container)}
+.ksu-empty__ico svg{width:28px;height:28px}
+.ksu-empty__title{margin:.25rem 0 0;font-size:1.05rem;font-weight:700;color:var(--on-surface)}
+.ksu-empty__text{margin:0;max-width:42ch;font-size:.9rem;color:var(--on-surface-variant)}
+.ksu-empty__actions{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-top:.5rem}
+.ksu-empty--error .ksu-empty__ico{background:var(--error-container);color:var(--on-error-container)}
+.ksu-empty--loading .ksu-empty__ico{background:var(--surface-container-high)}
+.ksu-skeleton{display:grid;gap:.6rem}
+.ksu-skeleton i{display:block;height:.9rem;border-radius:var(--shape-xs);background:linear-gradient(90deg,var(--surface-container) 0 40%,var(--surface-container-high) 50%,var(--surface-container) 60% 100%) 0 0/300% 100%;animation:ksu-sk 1.4s linear infinite}
+.ksu-skeleton i:nth-child(1){width:60%}.ksu-skeleton i:nth-child(3){width:80%}
+@keyframes ksu-sk{to{background-position:-150% 0}}
+@media (prefers-reduced-motion:reduce){.ksu-skeleton i{animation:none}}
+html.a11y-no-motion .ksu-skeleton i{animation:none}
+
+/* ---------- 11. Етапи процесу ---------- */
+.ksu-stepper{list-style:none;margin:0;padding:0;counter-reset:st;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:.75rem}
+.ksu-stepper__item{counter-increment:st;position:relative;padding:1rem 1rem 1rem 3.4rem;border:1px solid var(--outline-variant);border-radius:var(--shape-md);background:var(--surface-container-lowest)}
+.ksu-stepper__item::before{content:counter(st);position:absolute;left:1rem;top:1rem;display:grid;place-items:center;width:1.8rem;height:1.8rem;border-radius:50%;border:2px solid var(--outline);color:var(--on-surface-variant);font-weight:700;font-size:.85rem}
+.ksu-stepper__item b{display:block;font-size:.95rem;color:var(--on-surface)}
+.ksu-stepper__item small{display:block;margin-top:.15rem;color:var(--on-surface-variant);font-size:.8rem}
+.ksu-stepper__item--done::before{content:"✓";background:var(--primary);border-color:var(--primary);color:var(--on-primary)}
+.ksu-stepper__item--current{border-color:var(--primary);box-shadow:inset 0 3px 0 var(--cta)}
+.ksu-stepper__item--current::before{border-color:var(--primary);color:var(--primary);background:var(--primary-container)}
+
+/* ---------- 12. Історія (таймлайн) ---------- */
+.ksu-history{list-style:none;margin:0;padding:0 0 0 1.5rem;border-left:2px solid var(--outline-variant)}
+.ksu-history__item{position:relative;padding:0 0 1.25rem 1rem}
+.ksu-history__item::before{content:"";position:absolute;left:calc(-1.5rem - 7px);top:.3rem;width:12px;height:12px;border-radius:50%;background:var(--surface-container-lowest);border:2px solid var(--primary)}
+.ksu-history__item--key::before{background:var(--cta);border-color:var(--cta)}
+.ksu-history__year{display:block;font-size:1.15rem;font-weight:800;color:var(--primary);font-variant-numeric:tabular-nums}
+.ksu-history__item p{margin:.2rem 0 0;color:var(--on-surface);font-size:.92rem;max-width:60ch}
+@container (min-width:900px){.ksu-history--wide{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.5rem 0 0;border-left:0;border-top:2px solid var(--outline-variant)}
+ .ksu-history--wide .ksu-history__item{padding:0}
+ .ksu-history--wide .ksu-history__item::before{left:0;top:calc(-1.5rem - 8px)}}
+
+/* ---------- контейнери: компоненти підлаштовуються під ширину блоку, а не вікна ---------- */
+.demo__view,.ksu-phone__screen,.site-main,.mk-col{container-type:inline-size}
+/* рамка «телефон» для прикладів у гайді: 360 px, як вузький смартфон */
+.ksu-phone{width:min(100%,384px);margin:0 auto;padding:12px;border-radius:32px;background:var(--inverse-surface);box-shadow:var(--elevation-2)}
+.ksu-phone__screen{border-radius:22px;overflow:hidden;background:var(--surface);padding:14px;max-height:640px;overflow-y:auto}
+.ksu-states{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));gap:.75rem 1rem}
+.ksu-states figure{margin:0;display:flex;flex-direction:column;gap:.4rem;align-items:flex-start}
+.ksu-states figcaption{font-size:.75rem;font-weight:600;color:var(--on-surface-variant);text-transform:uppercase;letter-spacing:.04em}
+/* ---------- макет: службові підписи ---------- */
+.mk-pin{position:absolute;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--cta);color:var(--on-cta);font:700 13px/1 var(--font);box-shadow:var(--elevation-2);z-index:3}
+/* списки компонентів на всю ширину блоку (тема обмежує ширину звичайних списків тексту) */
+.ksu-program__item,.ksu-stepper__item,.ksu-campus__item,.ksu-speaker,.ksu-history__item,.ksu-chips li,.ksu-countdown__units li,.ksu-filter-item{max-width:none}

@@ -1,0 +1,30 @@
+/* Макети сайтів підрозділів ХДУ: розкладка секцій. Кольори, радіуси і тіні тільки з токенів. */
+.mk-hero{position:relative;border-radius:var(--shape-lg);padding:clamp(1.5rem,4vw,3rem);margin:0 0 1.5rem;color:#fff;background:linear-gradient(135deg,var(--brand-navy),var(--primary) 60%,var(--brand-academic));overflow:hidden}
+.mk-hero h1{color:#fff;font-size:clamp(1.6rem,1.1rem + 2vw,2.6rem);line-height:1.15;margin:.25rem 0 .75rem;max-width:22ch}
+.mk-hero p{max-width:60ch;color:var(--brand-ice);font-size:1.02rem;line-height:1.55;margin:0 0 1.1rem}
+.mk-hero .mk-kicker{color:var(--cta);font-weight:700;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;margin:0}
+.mk-hero .btn-outline-light{color:#fff;border-color:rgba(255,255,255,.6)}
+.mk-hero__emblem{position:absolute;right:clamp(1rem,4vw,3rem);top:50%;transform:translateY(-50%);width:clamp(90px,14vw,170px);opacity:.95;background:#fff;border-radius:50%;padding:6px}
+@container (max-width:760px){.mk-hero__emblem{display:none}}
+.mk-sec{margin:0 0 1.5rem}
+.mk-sec__head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.5rem 1rem;margin:0 0 1rem}
+.mk-sec__head h2{margin:0;font-size:var(--fs-h2)}
+.mk-sec__head a{font-weight:600;font-size:.9rem}
+.mk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,16rem),1fr));gap:1rem}
+.mk-card{display:flex;flex-direction:column;gap:.4rem;padding:1.1rem;border:1px solid var(--outline-variant);border-radius:var(--shape-md);background:var(--surface-container-lowest)}
+.mk-card h3{margin:0;font-size:1.05rem}
+.mk-card p{margin:0;color:var(--on-surface-variant);font-size:.9rem}
+.mk-card .mk-meta{font-size:.78rem;font-weight:600;color:var(--tertiary);text-transform:uppercase;letter-spacing:.04em}
+.mk-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));gap:1rem;margin:0 0 1.5rem;padding:0;list-style:none}
+.mk-stats li{padding:1rem 1.1rem;border-radius:var(--shape-md);background:var(--primary-container);color:var(--on-primary-container)}
+.mk-stats b{display:block;font-size:1.9rem;line-height:1.1;color:var(--primary)}
+.mk-two{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:1.25rem;align-items:start}
+@container (max-width:900px){.mk-two{grid-template-columns:1fr}}
+.mk-partners{display:flex;flex-wrap:wrap;gap:.75rem}
+.mk-partners span{display:grid;place-items:center;min-width:8.5rem;height:3.5rem;padding:0 1rem;border:1px dashed var(--outline-variant);border-radius:var(--shape-sm);color:var(--on-surface-variant);font-weight:600;font-size:.85rem;background:var(--surface-container-lowest)}
+.mk-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;padding:1.25rem 1.5rem;border-radius:var(--shape-md);background:var(--tertiary-container);color:var(--on-tertiary-container)}
+.mk-cta h2{margin:0;font-size:1.25rem;color:inherit}
+.mk-note{font-size:.78rem;color:var(--on-surface-variant);text-align:center;margin:1rem 0 0}
+/* підписи блоків для гайда: ?pins у адресі */
+.mk-show [data-mk]{position:relative;outline:2px dashed var(--cta);outline-offset:4px}
+.mk-show [data-mk]::before{content:attr(data-mk);position:absolute;left:6px;top:6px;z-index:5;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--cta);color:var(--on-cta);font:700 14px/1 var(--font);box-shadow:var(--elevation-2)}
