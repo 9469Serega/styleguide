@@ -131,7 +131,7 @@ P['cards']['d']='Новина, особа, подія, статистика'
 del P['prefooter']
 # ---------- нові сторінки v3 ----------
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-import c_lib,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,starter
+import c_lib,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,starter
 for k,v in c_lib.NEW.items():
     if k in P: raise SystemExit('dup '+k)
     P[k]=v
@@ -153,26 +153,27 @@ for k,v in c5.PREPEND.items():
     j=b.find('</p>',i) if i>=0 else -1
     P[k]['body']=(b[:j+4]+v+b[j+4:]) if j>=0 else v+b
 # ---------- Дерево розділів ----------
-TREE=[('start','Початок роботи','Доступ, розділ підрозділу, перші кроки і терміни',['how-to-use','news-or-page',('editing',['edit-mode','page-props','layout-board','block-panel','child-page','page-rights']),'site-setup','default-content','glossary']),
+TREE=[('start','Початок роботи','Доступ, розділ підрозділу, перші кроки і терміни',['how-to-use','news-or-page',('editing',['edit-mode','page-props','layout-board','block-panel','child-page','page-rights']),'login','site-setup','default-content','prelaunch',('internal',['file-sharing']),'glossary']),
 ('build','Створення контенту','Сторінки, редактор, посилання, компоненти, медіа, типи сторінок, кращі практики',[
-  ('pages',['page-layout','page-templates']),
+  ('pages',['page-layout','section-options','page-templates']),
   ('modules',[m[0] for m in c7.MODS]),
-  ('editor',['text-styles','action-links','icons-text','lang-text','word-paste','normalize','editor-images','editor-files','editor-translate','snippets']),
+  ('editor',['toolbar','text-styles','action-links','icons-text','lang-text','word-paste','normalize','editor-images','editor-files','editor-translate','snippets','math']),
   ('links',['internal-links','external','anchors','ext-docs']),
-  ('components',['buttons',('cards',['card-news','card-person','card-event']),'stats','teaser','lists','spacer','banners','docs',('tables',['table-settings']),'accordion','alerts','gallery','media-row','ksu-tiles','quotes',('forms',['google-form']),'handbook','share']),
-  ('media',[('images',['focal','image-meta','photo-sizes']),('alt',['alt-examples']),('video',['video-a11y']),('embeds',['transcripts']),'accessible-pdf','file-storage','file-names']),
-  ('content-types',[('ct-news',['news-form','news-title','news-photo','news-lang','news-dates','news-order','news-aggregator','news-archive','news-feeds','news-subscribe']),'ct-event','ct-staff','ct-publications','ct-policy','ct-registry','ct-leader','ct-grants','ct-programs']),
-  ('best',['writing','typical-errors',('headings',['heading-examples']),'contacts-info','ai-ready','ai-templates','design-guide'])]),
+  ('components',['buttons',('cards',['card-news','card-person','card-event','card-examples']),'stats','teaser',('lists',['teaser-vs-list','list-examples']),'spacer','banners','docs',('tables',['table-settings']),'accordion','alerts','gallery','media-row','ksu-tiles','quotes',('forms',['google-form']),'handbook','share']),
+  ('media',[('images',['focal','image-meta','photo-sizes','resize-photo']),('alt',['alt-examples']),('video',['video-a11y']),('embeds',['transcripts']),'audio','accessible-pdf',('file-storage',['file-folders','file-find']),'file-names','repository']),
+  ('content-types',[('ct-news',['news-form','news-title','news-photo','news-lang','news-dates','news-order','news-aggregator','news-archive','news-feeds','news-subscribe']),('ct-event',['event-series','event-list','event-cats']),('ct-staff',['staff-profiles','staff-related','staff-groups']),('ct-publications',['pub-list']),'ct-policy','ct-registry','ct-leader','ct-grants',('ct-programs',['program-list'])]),
+  ('taxonomy',['tax-news','tax-related','tax-best']),
+  ('best',['writing','typical-errors',('headings',['heading-examples']),'contacts-info',('ai-ready',['schema-org']),'ai-templates','design-guide'])]),
 ('manage','Керування сайтом','Шапка, меню, футер, вміст, адреси, пошук, соцмережі',[
-  ('sitewide',[('header',['utility']),('menu',['menu-mobile','menu-add']),'sidebar','breadcrumbs',('footer',['footer-edit','services-strip','global-message'])]),
-  ('content-manage',['unpublish','history','not-found','roles']),
-  ('urls',['redirects']),('search',['search-results','seo-keywords','sitemaps','robots','llms','lang-versions','analytics']),('social',['og-share'])]),
+  ('sitewide',[('header',['utility']),('menu',['menu-mobile','menu-add','menu-external','menu-dropdown']),'sidebar','breadcrumbs',('footer',['footer-edit','services-strip','global-message'])]),
+  ('content-manage',['content-by-type','unpublish','clone-page','history','not-found',('roles',['roles-grant'])]),
+  ('urls',['redirects']),('search',['search-results','seo-keywords','sitemaps','robots','llms','lang-versions','analytics','search-console']),('social',['og-share'])]),
 ('design','Дизайн і бренд','Назва, логотипи і їх розміщення, кольори, шрифти, тема сайту',['name',('logo',['logo-small','logo-versions','logo-clearspace','logo-misuse']),('logo-placement',['pl-'+c[0] for c in CASES]),'logo-units','logo-cobrand',('colors',['color-use']),'type','graphics','theme']),
-('support','Підтримка','Доступність, чеклісти, запуск, питання, обмеження, зворотний зв\'язок',['resources',('troubleshooting',['ts-news-missing','ts-no-button','ts-format','ts-stale-form','ts-undo','ts-which-block']),('a11y',['a11y-check','a11y-common','a11y-panel']),'checklist','content-health',('site-rules',['pol-brand','pol-copyright','pol-privacy','pol-content','pol-social','pol-security','pol-embeds','pol-review','pol-vuln','pol-editorial','pol-terms','pol-cookies']),'launch','onboarding','faq','known-issues','roadmap','feedback','ai-use','sg-coverage']),
+('support','Підтримка','Доступність, чеклісти, запуск, питання, обмеження, зворотний зв\'язок',['resources',('troubleshooting',['ts-news-missing','ts-no-button','ts-format','ts-stale-form','ts-undo','ts-which-block']),('a11y',['a11y-commitment','a11y-check','a11y-tools','a11y-common','a11y-empty','a11y-target','a11y-panel']),'checklist','content-health',('site-rules',['pol-brand','pol-copyright','pol-privacy','pol-content','pol-social','pol-security','pol-embeds','pol-review','pol-vuln','pol-editorial','pol-terms','pol-cookies','pol-political']),'launch','onboarding','faq','known-issues','roadmap','feedback','ai-use','sg-coverage']),
 (c16.GROUP[0],c16.GROUP[1],c16.GROUP[2],c16.ITEMS)]
 GF={'whatsnew':'whats-new'}
 SL={'page-templates':'templates','site-rules':'policies','pol-brand':'brand','pol-copyright':'copyright','pol-privacy':'privacy','pol-content':'content','pol-social':'social-media','pol-security':'security','pol-embeds':'embeds','pol-review':'review','sg-coverage':'styleguide-coverage','logo-placement':'placement','logo-small':'small','logo-versions':'versions','logo-clearspace':'clear-space','logo-misuse':'misuse','color-use':'contrast','menu-mobile':'mobile','menu-add':'add-page','footer-edit':'edit','internal-links':'internal','card-news':'news','card-person':'person','card-event':'event','logo-units':'lockups','logo-cobrand':'partners','content-types':'page-types','content-manage':'content','ct-news':'news','ct-event':'event','ct-staff':'staff','ct-publications':'publications','ct-policy':'policies','ct-grants':'opportunities','ct-programs':'programs','best':'best-practices','a11y-check':'check','a11y-common':'common-issues','alt-examples':'examples','heading-examples':'examples','table-settings':'customize','video-a11y':'accessibility','image-meta':'metadata','focal':'focal-point','page-props':'properties','layout-board':'layout','page-rights':'permissions','news-form':'form','news-title':'title','news-photo':'photo','news-lang':'english','news-dates':'dates','news-order':'order','news-aggregator':'homepage','news-archive':'archive','news-feeds':'feeds','editor-images':'images','editor-files':'files','editor-translate':'translate','ct-registry':'documents','ct-leader':'leader','typical-errors':'common-mistakes','search-results':'results','seo-keywords':'seo','ts-news-missing':'news-missing','ts-no-button':'no-edit-button','ts-format':'formatting','ts-stale-form':'stale-form','ts-undo':'undo','ts-which-block':'which-module','pol-vuln':'vulnerabilities','news-subscribe':'subscribe','a11y-panel':'panel','pol-editorial':'editorial','pol-terms':'terms','pol-cookies':'cookies'}
-SL.update(c16.SL)
+SL.update(c16.SL);SL.update(c17.SL);SL.update(c18.SL)
 def fold(s):return s[3:] if s.startswith('pl-') else s[4:] if s.startswith('mod-') else SL.get(s,s)
 NODES={};ORDER=[]
 NODES['home']=dict(path=[],parent=None,group=None,children=[])
