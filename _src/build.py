@@ -131,7 +131,7 @@ P['cards']['d']='Новина, особа, подія, статистика'
 del P['prefooter']
 # ---------- нові сторінки v3 ----------
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-import c_lib,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,starter
+import c_lib,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,starter
 for k,v in c_lib.NEW.items():
     if k in P: raise SystemExit('dup '+k)
     P[k]=v
@@ -148,6 +148,9 @@ for M_ in (c9,c10):
             P[k]['body']=b_[:e_]+v+b_[e_:]
 for k,a,b in c8.FIX:
     assert a in P[k]['body'],(k,a[:60]);P[k]['body']=P[k]['body'].replace(a,b)
+for k,v in c19.APPEND.items():
+    b_=P[k]['body'];i_=b_.rfind('<p class="see">Див. також')
+    P[k]['body']=(b_[:i_]+v+b_[i_:]) if i_>=0 else b_+v
 for k,v in c5.PREPEND.items():
     b=P[k]['body'];i=b.find('<p class="lead">')
     j=b.find('</p>',i) if i>=0 else -1
@@ -203,7 +206,7 @@ def gcards(s):
         cards+=f'<div class="gcard"><h3><a href="@@{c}">{e(P[c]["t"])}</a></h3><p>{e(P[c]["d"])}</p>'+(f'<ul>{sub}</ul>' if sub else '')+'</div>'
     return f'<div class="gcards">{cards}</div>'
 for g,gt,gd,items in TREE:
-    P['g-'+g]['body']=f'<p class="lead">{e(gd)}.</p>'+gcards('g-'+g)
+    P['g-'+g]['body']=f'<p class="lead">{e(gd)}.</p>'+c19.GROUP.get(g,'')+gcards('g-'+g)
 for s in ['sitewide','content-manage','best','media','content-types','editing','search']:
     P[s]['body']+='<h2>Сторінки розділу</h2>'+gcards(s)
 for k in P:
